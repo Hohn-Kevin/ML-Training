@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Clara Schmidt
+Kartennummer: **** **** **** 6465
+Zeitraum: 28.05.2026 bis 03.07.2026
+TANKSTELLE Frankfurt am Main  94,42 EUR
+APOTHEKE Mainz  16,41 EUR
+Abrechnungssaldo: 1.104,71 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Clara Lange
+Auftraggeber-IBAN: DE54147505464126726764
+Empfänger: Morgenrot Handel GmbH | IBAN DE75374888502274233062
+Betrag: 5.819,11 EUR
+Verwendungszweck: ZAHLUNG-2024-71731
+Ausführungstag: 06.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

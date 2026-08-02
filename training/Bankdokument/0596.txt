@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Clara Weber
+Auftraggeber-IBAN: DE26169543269222844289
+Empfänger: Kontor Sieben GmbH | IBAN DE13705419667082519744
+Betrag: 665,25 EUR
+Verwendungszweck: ZAHLUNG-2028-71308
+Ausführungstag: 28.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

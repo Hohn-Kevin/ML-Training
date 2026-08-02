@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Anna Becker
+IBAN: DE52270901408922173562 | Auszug 5/2026
+Alter Kontostand: 3.433,43 EUR
+12.07.2026  SEPA-Lastschrift Energie  +2.542,29 EUR
+06.07.2026  Bargeldauszahlung  -968,64 EUR
+Neuer Kontostand: 2.431,93 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Wellenform GmbH | Hauptstraße 110, 55772 Berlin
+An: Tina Hohn, Parkallee 7, 59497 Rostock
+Belegnummer RG-2025-76656 vom 23.06.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 3.223,45 EUR
+Steueranteil: 225,64 EUR
+GESAMTBETRAG: 3.449,09 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE97766863479588841079

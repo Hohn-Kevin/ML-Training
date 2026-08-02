@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Rheinische Direktbank
+Kontoinhaber/in: Jonas Koch
+IBAN: DE23000910500220339230 | Auszug 9/2026
+Alter Kontostand: 1.467,61 EUR
+25.07.2026  SEPA-Lastschrift Energie  +1.355,09 EUR
+07.07.2026  Bargeldauszahlung  -448,67 EUR
+Neuer Kontostand: 1.156,67 EUR
+Dokument maschinell erstellt.

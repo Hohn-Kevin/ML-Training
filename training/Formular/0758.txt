@@ -1,0 +1,9 @@
+SEPA-LASTSCHRIFTMANDAT
+Zahlungspflichtige Person: Hasan Schmidt
+Gläubiger: ______________________________________
+IBAN: DE25293222057719509926
+BIC: ____________________
+[ ] einmalige Zahlung   [ ] wiederkehrende Zahlung
+Ich ermächtige den Zahlungsempfänger zum Einzug fälliger Beträge.
+Ich bestätige die Richtigkeit der Angaben.
+Ort, Datum: ______________  Unterschrift: ______________

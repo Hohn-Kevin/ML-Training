@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Klara Becker
+Auftraggeber-IBAN: DE98755224017158500227
+Empfänger: Wellenform GmbH | IBAN DE68118558704108492769
+Betrag: 5.882,53 EUR
+Verwendungszweck: ZAHLUNG-2026-35004
+Ausführungstag: 29.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

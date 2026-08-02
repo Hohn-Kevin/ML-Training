@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Ida Krüger
+Auftraggeber-IBAN: DE94325035135513187235
+Empfänger: Stadtgrün GmbH | IBAN DE59131068052642273180
+Betrag: 7.241,52 EUR
+Verwendungszweck: ZAHLUNG-2025-77782
+Ausführungstag: 20.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

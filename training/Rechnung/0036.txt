@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Elbwerk KG | Bahnhofstraße 7, 41250 Potsdam
+An: Leon Zimmermann, Kirchplatz 53, 86801 Dortmund
+Belegnummer RG-2024-24272 vom 16.05.2026
+Verkauf: Catering
+Zwischensumme: 1.766,89 EUR
+Steueranteil: 123,68 EUR
+GESAMTBETRAG: 1.890,57 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE13050540353576340138

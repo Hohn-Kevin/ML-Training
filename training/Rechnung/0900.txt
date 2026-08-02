@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Marktstraße 123, 15602 Berlin
+An: Jonas Richter, Parkallee 56, 19558 München
+Belegnummer RG-2023-88458 vom 04.07.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 4.049,73 EUR
+Steueranteil: 283,48 EUR
+GESAMTBETRAG: 4.333,21 EUR
+Bitte bis 09.09.2026 Überweisen.
+IBAN: DE40129709423499162790

@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Rana Becker
+Kartennummer: **** **** **** 3115
+Zeitraum: 16.06.2026 bis 31.07.2026
+TANKSTELLE Nürnberg  319,64 EUR
+BAHN Mainz  15,75 EUR
+Abrechnungssaldo: 428,82 EUR
+Dokument maschinell erstellt.

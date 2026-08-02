@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Leon Fischer
+Auftraggeber-IBAN: DE25971384762148678107
+Empfänger: Morgenrot Handel GmbH | IBAN DE28361892384248159204
+Betrag: 4.011,89 EUR
+Verwendungszweck: ZAHLUNG-2023-88905
+Ausführungstag: 28.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

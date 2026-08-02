@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Klara Klein
+Auftraggeber-IBAN: DE39067027680376126790
+Empfänger: Hansa Service OHG | IBAN DE36979394387153116537
+Betrag: 2.875,76 EUR
+Verwendungszweck: ZAHLUNG-2025-47794
+Ausführungstag: 14.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

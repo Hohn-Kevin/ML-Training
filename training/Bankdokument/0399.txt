@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Rana Fischer
+Auftraggeber-IBAN: DE21785800825070565187
+Empfänger: Kontor Sieben GmbH | IBAN DE85003728784014516743
+Betrag: 8.967,81 EUR
+Verwendungszweck: ZAHLUNG-2026-44931
+Ausführungstag: 20.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

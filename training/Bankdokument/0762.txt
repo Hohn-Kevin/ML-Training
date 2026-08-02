@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Greta Fischer
+Auftraggeber-IBAN: DE78078867333394037019
+Empfänger: Rheinblick AG | IBAN DE31596685126529646605
+Betrag: 2.519,10 EUR
+Verwendungszweck: ZAHLUNG-2028-83774
+Ausführungstag: 30.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

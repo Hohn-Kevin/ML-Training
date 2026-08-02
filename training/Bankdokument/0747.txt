@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Greta Klein
+Auftraggeber-IBAN: DE98841712646867916658
+Empfänger: Alpenstern e.K. | IBAN DE74778707770945915242
+Betrag: 84,44 EUR
+Verwendungszweck: ZAHLUNG-2023-68870
+Ausführungstag: 30.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

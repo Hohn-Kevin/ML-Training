@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Elena Koch
+Auftraggeber-IBAN: DE76246570786215403672
+Empfänger: Nordlicht GmbH | IBAN DE04846222501745705641
+Betrag: 8.122,55 EUR
+Verwendungszweck: ZAHLUNG-2023-27763
+Ausführungstag: 04.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

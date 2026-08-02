@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Hasan Schulz
+IBAN: DE46799030716504509056 | Auszug 2/2026
+Alter Kontostand: 6.742,91 EUR
+29.06.2026  Kartenzahlung Supermarkt  -2.434,65 EUR
+25.07.2026  Online-Überweisung  -1.337,37 EUR
+Neuer Kontostand: 11.134,21 EUR
+Dokument maschinell erstellt.

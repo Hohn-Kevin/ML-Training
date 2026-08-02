@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Ahornweg 66, 95246 Bremen
+An: Nico Becker, Marktstraße 12, 21775 Hamburg
+Belegnummer RG-2026-75424 vom 21.05.2026
+Verkauf: Reinigungsmittel
+Zwischensumme: 1.448,36 EUR
+Steueranteil: 275,19 EUR
+GESAMTBETRAG: 1.723,55 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE88072838281202717431

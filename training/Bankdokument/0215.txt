@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Mara Richter
+Auftraggeber-IBAN: DE16625641097514218500
+Empfänger: Kern & Partner | IBAN DE27682253836647273668
+Betrag: 5.688,33 EUR
+Verwendungszweck: ZAHLUNG-2027-66785
+Ausführungstag: 25.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Paul Schneider
+Auftraggeber-IBAN: DE08731284887322175315
+Empfänger: Elbwerk KG | IBAN DE86933332062006799219
+Betrag: 3.462,85 EUR
+Verwendungszweck: ZAHLUNG-2028-51287
+Ausführungstag: 21.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

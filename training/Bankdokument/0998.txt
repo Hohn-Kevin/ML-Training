@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Hasan Keller
+IBAN: DE64631429427262098200 | Auszug 10/2026
+Alter Kontostand: 10.947,26 EUR
+25.07.2026  Kartenzahlung Supermarkt  +3.497,82 EUR
+02.07.2026  Gutschrift  -437,44 EUR
+Neuer Kontostand: 5.376,90 EUR
+Dokument maschinell erstellt.

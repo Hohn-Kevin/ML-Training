@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Stadtgrün GmbH | Hafenallee 104, 41075 Dortmund
+An: Hasan Schulz, Schillerstraße 129, 26344 Dortmund
+Belegnummer RG-2026-54222 vom 18.05.2026
+Verkauf: Leuchten
+Zwischensumme: 3.233,43 EUR
+Steueranteil: 226,34 EUR
+GESAMTBETRAG: 3.459,77 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE57969331074255177332

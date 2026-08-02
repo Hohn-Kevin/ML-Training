@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Mara Fischer
+Auftraggeber-IBAN: DE51366683310644061720
+Empfänger: Alpenstern e.K. | IBAN DE27540501176122627408
+Betrag: 3.682,66 EUR
+Verwendungszweck: ZAHLUNG-2027-23912
+Ausführungstag: 04.08.2026 | Status: angenommen
+Dokument maschinell erstellt.

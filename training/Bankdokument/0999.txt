@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Rana Klein
+Auftraggeber-IBAN: DE52172267339482617048
+Empfänger: Wellenform GmbH | IBAN DE71045712825358562849
+Betrag: 6.819,64 EUR
+Verwendungszweck: ZAHLUNG-2025-99863
+Ausführungstag: 29.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Greta Klein
+Auftraggeber-IBAN: DE25254820264760260039
+Empfänger: Elbwerk KG | IBAN DE72629710142055166833
+Betrag: 5.347,14 EUR
+Verwendungszweck: ZAHLUNG-2026-51307
+Ausführungstag: 28.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

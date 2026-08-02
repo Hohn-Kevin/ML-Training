@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Rosenweg 129, 36724 Hannover
+An: Clara Wolf, Bergweg 104, 53062 Nürnberg
+Belegnummer RG-2024-78909 vom 10.07.2026
+Verkauf: Transportleistung
+Zwischensumme: 4.009,70 EUR
+Steueranteil: 761,84 EUR
+GESAMTBETRAG: 4.771,54 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE47686877224260461109

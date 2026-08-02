@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+Nordbank
+Kontoinhaber/in: Sven Fischer
+Kartennummer: **** **** **** 7241
+Zeitraum: 15.06.2026 bis 09.07.2026
+TANKSTELLE Essen  113,42 EUR
+SUPERMARKT Dortmund  153,84 EUR
+Abrechnungssaldo: 68,82 EUR
+Dokument maschinell erstellt.

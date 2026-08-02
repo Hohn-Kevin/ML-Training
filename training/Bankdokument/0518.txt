@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Yusuf Meyer
+IBAN: DE25860681415405883960 | Auszug 5/2026
+Alter Kontostand: 8.833,00 EUR
+22.07.2026  SEPA-Lastschrift Energie  +3.153,98 EUR
+10.07.2026  Bargeldauszahlung  +929,97 EUR
+Neuer Kontostand: 5.238,24 EUR
+Dokument maschinell erstellt.

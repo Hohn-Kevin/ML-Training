@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Anna Lange
+IBAN: DE86203827682469089886 | Auszug 7/2026
+Alter Kontostand: 11.791,21 EUR
+11.07.2026  SEPA-Lastschrift Energie  -2.857,16 EUR
+17.07.2026  Bargeldauszahlung  +799,87 EUR
+Neuer Kontostand: 7.714,68 EUR
+Dokument maschinell erstellt.

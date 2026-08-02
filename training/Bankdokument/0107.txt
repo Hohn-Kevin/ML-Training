@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Nico Neumann
+Auftraggeber-IBAN: DE44474186771260723939
+Empfänger: Nordlicht GmbH | IBAN DE38054046373108922431
+Betrag: 4.318,05 EUR
+Verwendungszweck: ZAHLUNG-2023-63604
+Ausführungstag: 23.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

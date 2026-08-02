@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Nordlicht GmbH | Parkallee 147, 60573 Bremen
+An: Ida Becker, Parkallee 115, 42042 Berlin
+Belegnummer RG-2026-45449 vom 12.05.2026
+Verkauf: Softwarelizenz
+Zwischensumme: 2.633,11 EUR
+Steueranteil: 184,32 EUR
+GESAMTBETRAG: 2.817,43 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE54117869076539001091

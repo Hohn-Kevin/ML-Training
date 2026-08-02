@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Marktstraße 75, 86633 Köln
+An: Greta Peters, Ahornweg 128, 25941 Berlin
+Belegnummer RG-2027-32353 vom 04.07.2026
+Verkauf: HotelÜbernachtung
+Zwischensumme: 3.679,19 EUR
+Steueranteil: 257,54 EUR
+GESAMTBETRAG: 3.936,73 EUR
+Bitte bis 26.08.2026 Überweisen.
+IBAN: DE18298625367617445815

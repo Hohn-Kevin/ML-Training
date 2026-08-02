@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Rosenweg 93, 66311 München
+An: Jonas Weber, Lindenweg 155, 21345 Leipzig
+Belegnummer RG-2026-50822 vom 17.05.2026
+Verkauf: Werkzeugset
+Zwischensumme: 3.293,18 EUR
+Steueranteil: 230,52 EUR
+GESAMTBETRAG: 3.523,70 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE81272330089091057948

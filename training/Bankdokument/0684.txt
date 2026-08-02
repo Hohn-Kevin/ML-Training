@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Hasan Wagner
+Auftraggeber-IBAN: DE17287937676485095765
+Empfänger: Alpenstern e.K. | IBAN DE38485138372799960782
+Betrag: 6.828,71 EUR
+Verwendungszweck: ZAHLUNG-2023-97843
+Ausführungstag: 16.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Stadtgrün GmbH | Ahornweg 128, 25618 München
+An: Yusuf Hoffmann, Ahornweg 98, 79861 Nürnberg
+Belegnummer RG-2026-56612 vom 05.07.2026
+Verkauf: Leuchten
+Zwischensumme: 547,61 EUR
+Steueranteil: 104,05 EUR
+GESAMTBETRAG: 651,65 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE80169159500458040544

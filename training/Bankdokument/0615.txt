@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Jonas Becker
+IBAN: DE89507283036774856239 | Auszug 4/2026
+Alter Kontostand: 11.130,28 EUR
+31.07.2026  SEPA-Lastschrift Energie  -2.233,06 EUR
+09.07.2026  Bargeldauszahlung  -705,38 EUR
+Neuer Kontostand: 13.606,81 EUR
+Dokument maschinell erstellt.

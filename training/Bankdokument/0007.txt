@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Nico Hoffmann
+Kartennummer: **** **** **** 1011
+Zeitraum: 31.05.2026 bis 27.07.2026
+HOTEL Mainz  27,76 EUR
+SUPERMARKT Potsdam  110,08 EUR
+Abrechnungssaldo: 412,71 EUR
+Dokument maschinell erstellt.

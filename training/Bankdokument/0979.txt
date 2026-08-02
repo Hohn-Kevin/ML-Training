@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Olivia Hohn
+Auftraggeber-IBAN: DE58139343723140115684
+Empfänger: Alpenstern e.K. | IBAN DE17280874438065501388
+Betrag: 8.521,83 EUR
+Verwendungszweck: ZAHLUNG-2025-79195
+Ausführungstag: 13.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

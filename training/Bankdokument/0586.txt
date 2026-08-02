@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Felix Peters
+Auftraggeber-IBAN: DE32532372970870853706
+Empfänger: Wellenform GmbH | IBAN DE97323798449866585695
+Betrag: 5.917,91 EUR
+Verwendungszweck: ZAHLUNG-2024-98484
+Ausführungstag: 13.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

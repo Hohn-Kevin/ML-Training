@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Nico Hohn
+IBAN: DE34001295706683044454 | Auszug 4/2026
+Alter Kontostand: 1.224,91 EUR
+29.07.2026  Überweisung Miete  +2.177,87 EUR
+12.07.2026  Dauerauftrag  -376,94 EUR
+Neuer Kontostand: 281,48 EUR
+Dokument maschinell erstellt.

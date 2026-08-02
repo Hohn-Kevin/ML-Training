@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Sven Schmidt
+IBAN: DE69209574283703110069 | Auszug 11/2026
+Alter Kontostand: -6,16 EUR
+22.07.2026  Gehaltseingang  +1.984,88 EUR
+24.07.2026  Bargeldauszahlung  -303,43 EUR
+Neuer Kontostand: 7.414,76 EUR
+Dokument maschinell erstellt.

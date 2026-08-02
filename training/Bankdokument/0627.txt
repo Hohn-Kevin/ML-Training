@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Yusuf Schmidt
+IBAN: DE90306339138471952460 | Auszug 5/2026
+Alter Kontostand: -1.414,30 EUR
+28.06.2026  Überweisung Miete  -2.390,66 EUR
+27.07.2026  Dauerauftrag  -220,72 EUR
+Neuer Kontostand: 1.522,67 EUR
+Dokument maschinell erstellt.

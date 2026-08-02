@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Leon Wagner
+Auftraggeber-IBAN: DE02299977662671544393
+Empfänger: Sonnenfeld Services | IBAN DE63699589840561393760
+Betrag: 5.458,60 EUR
+Verwendungszweck: ZAHLUNG-2024-80263
+Ausführungstag: 09.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

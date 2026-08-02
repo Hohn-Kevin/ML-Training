@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Klara Weber
+Auftraggeber-IBAN: DE19426114777344648553
+Empfänger: Nordlicht GmbH | IBAN DE88822752133895493918
+Betrag: 1.644,53 EUR
+Verwendungszweck: ZAHLUNG-2025-29214
+Ausführungstag: 22.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

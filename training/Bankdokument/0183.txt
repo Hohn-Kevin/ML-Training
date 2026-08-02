@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Leon Zimmermann
+IBAN: DE79053994357238014214 | Auszug 4/2026
+Alter Kontostand: 6.188,03 EUR
+30.06.2026  SEPA-Lastschrift Energie  -2.132,47 EUR
+08.07.2026  Bargeldauszahlung  +1.386,14 EUR
+Neuer Kontostand: 1.312,80 EUR
+Dokument maschinell erstellt.

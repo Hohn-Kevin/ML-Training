@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: David Becker
+IBAN: DE41285725688405861096 | Auszug 12/2026
+Alter Kontostand: 6.713,14 EUR
+30.07.2026  Kartenzahlung Supermarkt  -1.234,51 EUR
+07.07.2026  Bargeldauszahlung  +1.737,78 EUR
+Neuer Kontostand: 2.166,93 EUR
+Dokument maschinell erstellt.

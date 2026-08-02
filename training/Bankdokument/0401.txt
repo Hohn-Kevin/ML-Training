@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Olivia Meyer
+IBAN: DE31525349690947439989 | Auszug 4/2026
+Alter Kontostand: 25,60 EUR
+26.07.2026  Gehaltseingang  -222,56 EUR
+14.07.2026  Gutschrift  +665,04 EUR
+Neuer Kontostand: 11.940,57 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kern & Partner | Hafenallee 28, 42580 Berlin
+An: Felix Zimmermann, Hauptstraße 96, 59752 Leipzig
+Belegnummer RG-2023-50408 vom 16.06.2026
+Verkauf: Werkzeugset
+Zwischensumme: 48,59 EUR
+Steueranteil: 3,40 EUR
+GESAMTBETRAG: 51,99 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE21091788070626627693

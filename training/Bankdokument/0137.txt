@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Sven Hoffmann
+Auftraggeber-IBAN: DE32808286606434770972
+Empfänger: Rheinblick AG | IBAN DE44019535457571754066
+Betrag: 811,12 EUR
+Verwendungszweck: ZAHLUNG-2027-64033
+Ausführungstag: 24.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

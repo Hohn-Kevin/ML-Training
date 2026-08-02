@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Clara Fischer
+Kartennummer: **** **** **** 8765
+Zeitraum: 11.06.2026 bis 31.07.2026
+HOTEL Stuttgart  410,62 EUR
+BAHN Kiel  275,46 EUR
+Abrechnungssaldo: 1.744,73 EUR
+Dokument maschinell erstellt.

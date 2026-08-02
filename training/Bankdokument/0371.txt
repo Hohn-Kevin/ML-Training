@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Ben Krüger
+Auftraggeber-IBAN: DE55866775458518403742
+Empfänger: Wellenform GmbH | IBAN DE42073782963195697277
+Betrag: 8.716,19 EUR
+Verwendungszweck: ZAHLUNG-2023-47245
+Ausführungstag: 20.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

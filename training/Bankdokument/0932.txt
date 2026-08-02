@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Paul Peters
+IBAN: DE44040979638661006677 | Auszug 9/2026
+Alter Kontostand: -172,01 EUR
+25.07.2026  Gehaltseingang  -3.102,61 EUR
+13.07.2026  Bargeldauszahlung  -1.041,86 EUR
+Neuer Kontostand: 12.201,37 EUR
+Dokument maschinell erstellt.

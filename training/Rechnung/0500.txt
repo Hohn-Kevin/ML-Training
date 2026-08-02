@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kern & Partner | Bahnhofstraße 123, 50285 Dortmund
+An: Elena Wolf, Marktstraße 97, 90217 Rostock
+Belegnummer RG-2023-38693 vom 01.06.2026
+Verkauf: Leuchten
+Zwischensumme: 2.764,91 EUR
+Steueranteil: 193,54 EUR
+GESAMTBETRAG: 2.958,45 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE27950705405333102905

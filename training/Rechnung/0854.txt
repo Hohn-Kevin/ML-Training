@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kern & Partner | Bahnhofstraße 73, 16141 Mainz
+An: Clara Meyer, Hafenallee 30, 60179 Mainz
+Belegnummer RG-2027-15760 vom 29.05.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 1.101,42 EUR
+Steueranteil: 209,27 EUR
+GESAMTBETRAG: 1.310,69 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE04225889824419822174

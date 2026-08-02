@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Sven Klein
+Auftraggeber-IBAN: DE85528721540476593473
+Empfänger: Kern & Partner | IBAN DE09637406985927638351
+Betrag: 6.291,94 EUR
+Verwendungszweck: ZAHLUNG-2024-79820
+Ausführungstag: 06.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

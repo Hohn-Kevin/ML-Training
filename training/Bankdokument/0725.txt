@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Felix Keller
+Auftraggeber-IBAN: DE30514972040102987614
+Empfänger: Kern & Partner | IBAN DE89220331378847456710
+Betrag: 1.406,83 EUR
+Verwendungszweck: ZAHLUNG-2026-18942
+Ausführungstag: 17.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

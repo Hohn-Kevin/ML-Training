@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Gartenstraße 148, 30947 Mainz
+An: Sven Hoffmann, Rosenweg 122, 48873 Leipzig
+Belegnummer RG-2028-12773 vom 22.07.2026
+Verkauf: Transportleistung
+Zwischensumme: 862,17 EUR
+Steueranteil: 163,81 EUR
+GESAMTBETRAG: 1.025,99 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE05641201558274726936

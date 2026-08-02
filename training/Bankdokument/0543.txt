@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Leon Wolf
+Auftraggeber-IBAN: DE77147783114656156485
+Empfänger: Nordlicht GmbH | IBAN DE19047260701552575368
+Betrag: 7.768,60 EUR
+Verwendungszweck: ZAHLUNG-2026-47399
+Ausführungstag: 05.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

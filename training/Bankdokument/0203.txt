@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Klara Krüger
+Auftraggeber-IBAN: DE59252562450479648449
+Empfänger: Rheinblick AG | IBAN DE68162167194517379657
+Betrag: 6.061,46 EUR
+Verwendungszweck: ZAHLUNG-2027-60541
+Ausführungstag: 09.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

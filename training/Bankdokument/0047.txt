@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Ben Becker
+IBAN: DE83297695017208258289 | Auszug 12/2026
+Alter Kontostand: -1.428,72 EUR
+24.07.2026  SEPA-Lastschrift Energie  -366,32 EUR
+12.07.2026  Bargeldauszahlung  +24,87 EUR
+Neuer Kontostand: 169,05 EUR
+Dokument maschinell erstellt.

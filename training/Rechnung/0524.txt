@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Morgenrot Handel GmbH | Hafenallee 91, 93573 Hannover
+An: Rana Fischer, Hafenallee 136, 89838 Hannover
+Belegnummer RG-2026-43558 vom 19.05.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 4.076,58 EUR
+Steueranteil: 285,36 EUR
+GESAMTBETRAG: 4.361,95 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE33671903481158976047

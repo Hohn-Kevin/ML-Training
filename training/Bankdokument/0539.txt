@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+Nordbank
+Kontoinhaber/in: Leon Zimmermann
+Kartennummer: **** **** **** 4503
+Zeitraum: 03.06.2026 bis 25.07.2026
+HOTEL Kiel  368,04 EUR
+BAHN Rostock  180,66 EUR
+Abrechnungssaldo: 1.428,00 EUR
+Dokument maschinell erstellt.

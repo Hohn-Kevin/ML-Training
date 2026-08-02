@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Mara Keller
+Auftraggeber-IBAN: DE67961647288593168754
+Empfänger: Morgenrot Handel GmbH | IBAN DE95013433468032348303
+Betrag: 1.989,91 EUR
+Verwendungszweck: ZAHLUNG-2023-32384
+Ausführungstag: 28.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

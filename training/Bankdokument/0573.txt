@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Olivia Weber
+Auftraggeber-IBAN: DE01041224154043949440
+Empfänger: Westtor Technik GmbH | IBAN DE40703032141573438106
+Betrag: 8.853,23 EUR
+Verwendungszweck: ZAHLUNG-2025-13362
+Ausführungstag: 21.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

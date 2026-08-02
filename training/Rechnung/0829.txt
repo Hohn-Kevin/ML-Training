@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Rosenweg 3, 70903 Potsdam
+An: Clara Neumann, Rosenweg 11, 20269 München
+Belegnummer RG-2024-28546 vom 16.05.2026
+Verkauf: Reinigungsmittel
+Zwischensumme: 1.857,39 EUR
+Steueranteil: 352,90 EUR
+GESAMTBETRAG: 2.210,29 EUR
+Bitte bis 25.08.2026 Überweisen.
+IBAN: DE22644241612626693060

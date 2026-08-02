@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Ben Klein
+Kartennummer: **** **** **** 4130
+Zeitraum: 11.06.2026 bis 29.07.2026
+RESTAURANT Köln  397,65 EUR
+APOTHEKE Rostock  98,35 EUR
+Abrechnungssaldo: 563,28 EUR
+Dokument maschinell erstellt.

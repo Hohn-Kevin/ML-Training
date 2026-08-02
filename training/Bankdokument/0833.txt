@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Stadtbank
+Kontoinhaber/in: Elena Koch
+IBAN: DE50292968739927143255 | Auszug 8/2026
+Alter Kontostand: 1.533,09 EUR
+28.06.2026  Gehaltseingang  +1.216,46 EUR
+18.07.2026  Bargeldauszahlung  -1.399,59 EUR
+Neuer Kontostand: -465,74 EUR
+Dokument maschinell erstellt.

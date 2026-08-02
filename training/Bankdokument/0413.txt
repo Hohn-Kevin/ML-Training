@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Felix Becker
+Auftraggeber-IBAN: DE51214242404736604120
+Empfänger: Westtor Technik GmbH | IBAN DE97657453727225988523
+Betrag: 2.845,87 EUR
+Verwendungszweck: ZAHLUNG-2024-65534
+Ausführungstag: 24.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

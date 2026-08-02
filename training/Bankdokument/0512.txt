@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Sven Weber
+IBAN: DE73814244756469400309 | Auszug 4/2026
+Alter Kontostand: 9.923,35 EUR
+15.07.2026  SEPA-Lastschrift Energie  +645,58 EUR
+14.07.2026  Gutschrift  -1.695,92 EUR
+Neuer Kontostand: 6.964,52 EUR
+Dokument maschinell erstellt.

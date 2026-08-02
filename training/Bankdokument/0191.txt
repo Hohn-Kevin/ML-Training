@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Klara Schulz
+Auftraggeber-IBAN: DE27716126344662560767
+Empfänger: Sonnenfeld Services | IBAN DE66491257161824048256
+Betrag: 8.668,62 EUR
+Verwendungszweck: ZAHLUNG-2025-69857
+Ausführungstag: 24.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

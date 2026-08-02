@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Hasan Meyer
+Auftraggeber-IBAN: DE09580971791323905464
+Empfänger: Stadtgrün GmbH | IBAN DE75225638077504270796
+Betrag: 8.573,67 EUR
+Verwendungszweck: ZAHLUNG-2026-34018
+Ausführungstag: 02.08.2026 | Status: gebucht
+Dokument maschinell erstellt.

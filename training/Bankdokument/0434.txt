@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Felix Peters
+Auftraggeber-IBAN: DE02829441813106584050
+Empfänger: Rheinblick AG | IBAN DE59396444028638959364
+Betrag: 3.637,46 EUR
+Verwendungszweck: ZAHLUNG-2027-31495
+Ausführungstag: 19.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

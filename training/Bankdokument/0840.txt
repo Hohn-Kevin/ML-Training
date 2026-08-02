@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: David Weber
+Auftraggeber-IBAN: DE27710388224629023775
+Empfänger: Alpenstern e.K. | IBAN DE18132225568696410488
+Betrag: 3.673,43 EUR
+Verwendungszweck: ZAHLUNG-2025-93619
+Ausführungstag: 21.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

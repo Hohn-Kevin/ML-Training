@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Clara Weber
+IBAN: DE86005655950729139952 | Auszug 7/2026
+Alter Kontostand: 1.197,02 EUR
+08.07.2026  SEPA-Lastschrift Energie  -2.566,98 EUR
+31.07.2026  Dauerauftrag  +548,57 EUR
+Neuer Kontostand: 12.583,62 EUR
+Dokument maschinell erstellt.

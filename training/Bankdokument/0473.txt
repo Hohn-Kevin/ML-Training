@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Jonas Fischer
+IBAN: DE50740865532345891528 | Auszug 8/2026
+Alter Kontostand: 827,42 EUR
+31.07.2026  SEPA-Lastschrift Energie  -2.227,96 EUR
+11.07.2026  Dauerauftrag  -1.474,37 EUR
+Neuer Kontostand: 3.646,02 EUR
+Dokument maschinell erstellt.

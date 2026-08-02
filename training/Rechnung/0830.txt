@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Elbwerk KG | Hauptstraße 110, 30580 Hannover
+An: Tina Schneider, Marktstraße 125, 94890 Berlin
+Belegnummer RG-2025-75310 vom 22.06.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 1.482,29 EUR
+Steueranteil: 281,64 EUR
+GESAMTBETRAG: 1.763,92 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE61239803277990889769

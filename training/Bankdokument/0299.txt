@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Mara Neumann
+Auftraggeber-IBAN: DE45499917159614480924
+Empfänger: Sonnenfeld Services | IBAN DE01302004733389443920
+Betrag: 2.071,42 EUR
+Verwendungszweck: ZAHLUNG-2024-62848
+Ausführungstag: 27.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

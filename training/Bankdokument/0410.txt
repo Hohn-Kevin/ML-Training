@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Ben Peters
+Auftraggeber-IBAN: DE46950652215846926395
+Empfänger: Elbwerk KG | IBAN DE49642516393258260578
+Betrag: 7.280,52 EUR
+Verwendungszweck: ZAHLUNG-2027-67619
+Ausführungstag: 07.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

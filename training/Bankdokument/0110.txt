@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Elena Klein
+Auftraggeber-IBAN: DE03815971665096031726
+Empfänger: Elbwerk KG | IBAN DE58786513781108466457
+Betrag: 8.412,54 EUR
+Verwendungszweck: ZAHLUNG-2028-86999
+Ausführungstag: 05.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

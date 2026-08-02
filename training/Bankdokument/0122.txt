@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Rana Richter
+IBAN: DE24101468508322836997 | Auszug 6/2026
+Alter Kontostand: 4.766,29 EUR
+02.07.2026  SEPA-Lastschrift Energie  -739,37 EUR
+27.07.2026  Dauerauftrag  +292,17 EUR
+Neuer Kontostand: 10.826,66 EUR
+Dokument maschinell erstellt.

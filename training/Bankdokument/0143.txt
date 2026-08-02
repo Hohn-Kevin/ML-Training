@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: David Schmidt
+IBAN: DE63113129893063379437 | Auszug 5/2026
+Alter Kontostand: 1.822,23 EUR
+20.07.2026  Kartenzahlung Supermarkt  -217,01 EUR
+08.07.2026  Bargeldauszahlung  +1.212,65 EUR
+Neuer Kontostand: 11.838,44 EUR
+Dokument maschinell erstellt.

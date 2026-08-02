@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Hafenallee 106, 28029 Dortmund
+An: David Schneider, Hafenallee 120, 88846 Bremen
+Belegnummer RG-2026-20981 vom 02.07.2026
+Verkauf: Softwarelizenz
+Zwischensumme: 2.500,05 EUR
+Steueranteil: 475,01 EUR
+GESAMTBETRAG: 2.975,06 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE87895445243856275449

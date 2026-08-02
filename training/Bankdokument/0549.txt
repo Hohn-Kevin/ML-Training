@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Klara Richter
+Auftraggeber-IBAN: DE97333910036804821300
+Empfänger: Kern & Partner | IBAN DE10342321166473309171
+Betrag: 4.440,22 EUR
+Verwendungszweck: ZAHLUNG-2027-71936
+Ausführungstag: 27.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Tina Schulz
+IBAN: DE26744116093780620677 | Auszug 1/2026
+Alter Kontostand: -626,12 EUR
+29.06.2026  SEPA-Lastschrift Energie  -2.405,87 EUR
+11.07.2026  Online-Überweisung  -1.628,29 EUR
+Neuer Kontostand: -990,23 EUR
+Dokument maschinell erstellt.

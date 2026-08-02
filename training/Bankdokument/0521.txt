@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Olivia Hohn
+Auftraggeber-IBAN: DE79125208252587484105
+Empfänger: Sonnenfeld Services | IBAN DE52435244241354513999
+Betrag: 4.708,58 EUR
+Verwendungszweck: ZAHLUNG-2025-90039
+Ausführungstag: 10.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

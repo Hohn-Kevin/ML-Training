@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Clara Wagner
+Kartennummer: **** **** **** 9166
+Zeitraum: 27.06.2026 bis 13.07.2026
+TANKSTELLE Leipzig  366,71 EUR
+MOBILFUNK München  211,17 EUR
+Abrechnungssaldo: 367,28 EUR
+Dokument maschinell erstellt.

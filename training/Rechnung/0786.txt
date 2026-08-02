@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Parkallee 174, 14587 Köln
+An: Jonas Schmidt, Gartenstraße 161, 52796 Leipzig
+Belegnummer RG-2027-53467 vom 15.05.2026
+Verkauf: Catering
+Zwischensumme: 887,87 EUR
+Steueranteil: 62,15 EUR
+GESAMTBETRAG: 950,02 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE65829128390585534321

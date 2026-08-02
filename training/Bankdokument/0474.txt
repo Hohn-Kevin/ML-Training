@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Leon Weber
+Auftraggeber-IBAN: DE86646190238102926766
+Empfänger: Stadtgrün GmbH | IBAN DE62670441658795639956
+Betrag: 5.058,38 EUR
+Verwendungszweck: ZAHLUNG-2028-13354
+Ausführungstag: 05.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

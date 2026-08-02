@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Elbwerk KG | Marktstraße 95, 33755 Dortmund
+An: Hasan Klein, Hafenallee 42, 87831 Kiel
+Belegnummer RG-2026-57880 vom 31.07.2026
+Verkauf: Druckerpapier
+Zwischensumme: 3.775,47 EUR
+Steueranteil: 717,34 EUR
+GESAMTBETRAG: 4.492,81 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE37217222746933936254

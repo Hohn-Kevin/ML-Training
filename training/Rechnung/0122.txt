@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Elbwerk KG | Gartenstraße 153, 62653 Köln
+An: Greta Hoffmann, Schillerstraße 81, 55086 München
+Belegnummer RG-2023-84335 vom 13.05.2026
+Verkauf: Transportleistung
+Zwischensumme: 2.412,38 EUR
+Steueranteil: 458,35 EUR
+GESAMTBETRAG: 2.870,73 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE96441680719539867095

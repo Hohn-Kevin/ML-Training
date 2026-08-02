@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Elena Peters
+Auftraggeber-IBAN: DE58084229052528743127
+Empfänger: Wellenform GmbH | IBAN DE51137137114594619871
+Betrag: 6.011,73 EUR
+Verwendungszweck: ZAHLUNG-2027-95232
+Ausführungstag: 22.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Yusuf Lange
+Auftraggeber-IBAN: DE30890289564262899086
+Empfänger: Alpenstern e.K. | IBAN DE77388147521226175448
+Betrag: 2.561,19 EUR
+Verwendungszweck: ZAHLUNG-2023-67990
+Ausführungstag: 09.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

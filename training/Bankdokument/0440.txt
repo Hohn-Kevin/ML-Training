@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+Nordbank
+Kontoinhaber/in: Sven Neumann
+Kartennummer: **** **** **** 6936
+Zeitraum: 06.06.2026 bis 17.07.2026
+HOTEL Essen  8,52 EUR
+BAHN Kiel  241,29 EUR
+Abrechnungssaldo: 2.153,43 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Klara Wolf
+Auftraggeber-IBAN: DE39881121651987870235
+Empfänger: Westtor Technik GmbH | IBAN DE79501469967818771900
+Betrag: 2.842,49 EUR
+Verwendungszweck: ZAHLUNG-2028-37114
+Ausführungstag: 25.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

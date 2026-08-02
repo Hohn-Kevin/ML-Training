@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Ida Hoffmann
+IBAN: DE80346378178413550529 | Auszug 12/2026
+Alter Kontostand: 9.537,38 EUR
+06.07.2026  SEPA-Lastschrift Energie  -2.042,86 EUR
+23.07.2026  Dauerauftrag  -1.657,49 EUR
+Neuer Kontostand: 13.557,07 EUR
+Dokument maschinell erstellt.

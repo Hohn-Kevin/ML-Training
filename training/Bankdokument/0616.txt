@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Hasan Koch
+Auftraggeber-IBAN: DE76930355290444425024
+Empfänger: Rheinblick AG | IBAN DE76729484728037626552
+Betrag: 2.108,41 EUR
+Verwendungszweck: ZAHLUNG-2025-99695
+Ausführungstag: 22.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

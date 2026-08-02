@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Hasan Klein
+Auftraggeber-IBAN: DE64050312172359887704
+Empfänger: Sonnenfeld Services | IBAN DE64483968124498311589
+Betrag: 7.407,30 EUR
+Verwendungszweck: ZAHLUNG-2028-15842
+Ausführungstag: 04.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

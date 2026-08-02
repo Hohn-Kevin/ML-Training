@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Rosenweg 76, 98922 Hannover
+An: Rana Zimmermann, Gartenstraße 30, 63328 Dresden
+Belegnummer RG-2026-80690 vom 24.06.2026
+Verkauf: Transportleistung
+Zwischensumme: 1.962,88 EUR
+Steueranteil: 372,95 EUR
+GESAMTBETRAG: 2.335,82 EUR
+Bitte bis 12.09.2026 Überweisen.
+IBAN: DE81627869468576193999

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Greta Wolf
+Auftraggeber-IBAN: DE98078282860923786664
+Empfänger: Stadtgrün GmbH | IBAN DE98800752459861369050
+Betrag: 320,59 EUR
+Verwendungszweck: ZAHLUNG-2027-69681
+Ausführungstag: 06.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

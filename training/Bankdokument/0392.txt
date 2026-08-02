@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Ida Schneider
+Auftraggeber-IBAN: DE49346595358618749971
+Empfänger: Nordlicht GmbH | IBAN DE68800221244166711522
+Betrag: 8.195,66 EUR
+Verwendungszweck: ZAHLUNG-2023-13960
+Ausführungstag: 17.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

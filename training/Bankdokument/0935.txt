@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Greta Zimmermann
+IBAN: DE12761394085189172765 | Auszug 1/2026
+Alter Kontostand: 3.722,10 EUR
+30.06.2026  SEPA-Lastschrift Energie  +3.329,36 EUR
+14.07.2026  Gutschrift  -1.610,38 EUR
+Neuer Kontostand: 2.794,20 EUR
+Dokument maschinell erstellt.

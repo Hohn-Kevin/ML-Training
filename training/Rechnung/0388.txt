@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Nordlicht GmbH | Kirchplatz 4, 43735 Kiel
+An: Clara Wagner, Bahnhofstraße 80, 97548 Berlin
+Belegnummer RG-2027-78933 vom 09.05.2026
+Verkauf: Büromaterial
+Zwischensumme: 564,87 EUR
+Steueranteil: 107,33 EUR
+GESAMTBETRAG: 672,19 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE61168495317326282296

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Jonas Lange
+Auftraggeber-IBAN: DE94524792883370474243
+Empfänger: Nordlicht GmbH | IBAN DE81413977595126580969
+Betrag: 6.202,30 EUR
+Verwendungszweck: ZAHLUNG-2026-49046
+Ausführungstag: 01.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

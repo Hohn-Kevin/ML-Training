@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Felix Krüger
+Auftraggeber-IBAN: DE43635362651648274759
+Empfänger: Westtor Technik GmbH | IBAN DE83143805086051776939
+Betrag: 8.553,68 EUR
+Verwendungszweck: ZAHLUNG-2027-88689
+Ausführungstag: 01.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

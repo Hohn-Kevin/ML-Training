@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Sven Schulz
+Kartennummer: **** **** **** 6913
+Zeitraum: 03.06.2026 bis 05.07.2026
+TANKSTELLE Berlin  239,83 EUR
+BAHN Potsdam  156,15 EUR
+Abrechnungssaldo: 1.226,39 EUR
+Dokument maschinell erstellt.

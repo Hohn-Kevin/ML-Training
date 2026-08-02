@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Hauptstraße 113, 28131 Potsdam
+An: Leon Schmidt, Hauptstraße 24, 46130 Dortmund
+Belegnummer RG-2024-84533 vom 27.06.2026
+Verkauf: Softwarelizenz
+Zwischensumme: 3.108,55 EUR
+Steueranteil: 590,62 EUR
+GESAMTBETRAG: 3.699,17 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE03506108107617821589

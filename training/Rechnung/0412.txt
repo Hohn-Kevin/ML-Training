@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Hafenallee 6, 81007 Stuttgart
+An: Hasan Peters, Lindenweg 41, 93966 Dortmund
+Belegnummer RG-2026-56352 vom 11.07.2026
+Verkauf: Werkzeugset
+Zwischensumme: 4.025,20 EUR
+Steueranteil: 281,76 EUR
+GESAMTBETRAG: 4.306,96 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE65222300265181954715

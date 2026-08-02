@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Stadtbank
+Kontoinhaber/in: Clara Richter
+IBAN: DE69003527416415575204 | Auszug 5/2026
+Alter Kontostand: 6.618,41 EUR
+29.06.2026  Gehaltseingang  -880,91 EUR
+21.07.2026  Bargeldauszahlung  +107,77 EUR
+Neuer Kontostand: 10.255,95 EUR
+Dokument maschinell erstellt.

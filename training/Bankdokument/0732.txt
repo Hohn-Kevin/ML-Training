@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Hasan Keller
+IBAN: DE04433934918134636453 | Auszug 10/2026
+Alter Kontostand: 7.962,67 EUR
+21.07.2026  Gehaltseingang  +2.573,80 EUR
+25.07.2026  Dauerauftrag  -1.668,62 EUR
+Neuer Kontostand: 9.448,59 EUR
+Dokument maschinell erstellt.

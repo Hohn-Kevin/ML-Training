@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Sven Schmidt
+Auftraggeber-IBAN: DE09520708424537894475
+Empfänger: Morgenrot Handel GmbH | IBAN DE04058846685169011930
+Betrag: 8.645,82 EUR
+Verwendungszweck: ZAHLUNG-2023-31294
+Ausführungstag: 26.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Rana Hoffmann
+IBAN: DE63722683783613013319 | Auszug 8/2026
+Alter Kontostand: 10.449,23 EUR
+30.06.2026  SEPA-Lastschrift Energie  -2.778,90 EUR
+19.07.2026  Online-Überweisung  +1.097,26 EUR
+Neuer Kontostand: 315,43 EUR
+Dokument maschinell erstellt.

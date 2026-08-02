@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Hafenallee 117, 46901 Hamburg
+An: Anna Klein, Schillerstraße 151, 58240 Potsdam
+Belegnummer RG-2027-53747 vom 27.06.2026
+Verkauf: Ersatzteile
+Zwischensumme: 1.725,82 EUR
+Steueranteil: 327,91 EUR
+GESAMTBETRAG: 2.053,73 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE63241909919660064980

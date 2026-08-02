@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Olivia Weber
+Auftraggeber-IBAN: DE27000245242117103162
+Empfänger: Westtor Technik GmbH | IBAN DE91065634069961149930
+Betrag: 5.504,84 EUR
+Verwendungszweck: ZAHLUNG-2025-54954
+Ausführungstag: 02.08.2026 | Status: angenommen
+Dokument maschinell erstellt.

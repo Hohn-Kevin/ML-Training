@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Mara Krüger
+IBAN: DE00657128048830143095 | Auszug 1/2026
+Alter Kontostand: 11.735,71 EUR
+22.07.2026  Überweisung Miete  -3.328,30 EUR
+13.07.2026  Bargeldauszahlung  +642,67 EUR
+Neuer Kontostand: 2.762,82 EUR
+Dokument maschinell erstellt.

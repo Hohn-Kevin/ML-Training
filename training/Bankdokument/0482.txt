@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Rana Richter
+Auftraggeber-IBAN: DE24013685410023841207
+Empfänger: Wellenform GmbH | IBAN DE62426560282765255982
+Betrag: 7.676,05 EUR
+Verwendungszweck: ZAHLUNG-2026-77310
+Ausführungstag: 19.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

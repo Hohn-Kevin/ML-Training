@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Jonas Lange
+Kartennummer: **** **** **** 1850
+Zeitraum: 15.06.2026 bis 18.07.2026
+HOTEL Frankfurt am Main  97,52 EUR
+BAHN Essen  184,57 EUR
+Abrechnungssaldo: 2.194,28 EUR
+Dokument maschinell erstellt.

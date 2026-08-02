@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Clara Becker
+IBAN: DE74997959431849450265 | Auszug 3/2026
+Alter Kontostand: 5.937,96 EUR
+12.07.2026  SEPA-Lastschrift Energie  -1.718,01 EUR
+27.06.2026  Dauerauftrag  -1.749,64 EUR
+Neuer Kontostand: 3.652,14 EUR
+Dokument maschinell erstellt.

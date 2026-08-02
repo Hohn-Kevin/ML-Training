@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Rana Weber
+Auftraggeber-IBAN: DE69205121272298097831
+Empfänger: Sonnenfeld Services | IBAN DE31741924635390497595
+Betrag: 8.982,54 EUR
+Verwendungszweck: ZAHLUNG-2028-77219
+Ausführungstag: 22.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

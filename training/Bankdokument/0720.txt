@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Jonas Koch
+Auftraggeber-IBAN: DE89550699045173630979
+Empfänger: Morgenrot Handel GmbH | IBAN DE03463714529270891963
+Betrag: 3.054,55 EUR
+Verwendungszweck: ZAHLUNG-2028-16744
+Ausführungstag: 14.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

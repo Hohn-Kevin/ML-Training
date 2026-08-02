@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Nico Zimmermann
+Auftraggeber-IBAN: DE65161001120646443335
+Empfänger: Kontor Sieben GmbH | IBAN DE70342439601886560837
+Betrag: 6.636,19 EUR
+Verwendungszweck: ZAHLUNG-2025-95616
+Ausführungstag: 19.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

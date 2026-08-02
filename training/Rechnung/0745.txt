@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Bergweg 138, 23342 Stuttgart
+An: Greta Peters, Rosenweg 174, 51202 Dresden
+Belegnummer RG-2027-65823 vom 13.05.2026
+Verkauf: Büromaterial
+Zwischensumme: 3.399,45 EUR
+Steueranteil: 645,90 EUR
+GESAMTBETRAG: 4.045,34 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE38296124417155872866

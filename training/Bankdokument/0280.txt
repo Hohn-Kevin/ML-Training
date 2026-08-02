@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Rana Klein
+IBAN: DE58029682701055943978 | Auszug 4/2026
+Alter Kontostand: 4.147,92 EUR
+27.06.2026  SEPA-Lastschrift Energie  -801,87 EUR
+01.07.2026  Online-Überweisung  +868,69 EUR
+Neuer Kontostand: 3.744,21 EUR
+Dokument maschinell erstellt.

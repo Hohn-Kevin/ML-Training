@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Ben Meyer
+Auftraggeber-IBAN: DE51296181896290364408
+Empfänger: Westtor Technik GmbH | IBAN DE22522972702499677750
+Betrag: 2.978,82 EUR
+Verwendungszweck: ZAHLUNG-2025-54802
+Ausführungstag: 29.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

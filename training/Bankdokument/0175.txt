@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Sven Fischer
+Auftraggeber-IBAN: DE75786812374353407466
+Empfänger: Elbwerk KG | IBAN DE44306082351180019730
+Betrag: 3.263,63 EUR
+Verwendungszweck: ZAHLUNG-2028-28149
+Ausführungstag: 27.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

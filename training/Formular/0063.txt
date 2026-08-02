@@ -1,0 +1,9 @@
+ANTRAGSFORMULAR
+Bitte vollständig und leserlich ausfüllen.
+Vorname, Nachname: Ben Schneider
+Geburtsdatum: 02.05.2003
+Anschrift: Marktstraße 77, 94358 Nürnberg
+Telefon: ____________________
+Gewünschter Beginn: ____ / ____ / ______
+Ich bestätige die Richtigkeit der Angaben.
+Ort, Datum: ______________  Unterschrift: ______________

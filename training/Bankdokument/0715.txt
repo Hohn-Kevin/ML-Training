@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: David Zimmermann
+Auftraggeber-IBAN: DE49257164479418157631
+Empfänger: Wellenform GmbH | IBAN DE29296148748735113782
+Betrag: 5.137,69 EUR
+Verwendungszweck: ZAHLUNG-2023-81231
+Ausführungstag: 09.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

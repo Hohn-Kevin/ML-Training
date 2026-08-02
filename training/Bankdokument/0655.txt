@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Anna Weber
+Auftraggeber-IBAN: DE84998561131297828534
+Empfänger: Nordlicht GmbH | IBAN DE58707078422970232742
+Betrag: 2.914,78 EUR
+Verwendungszweck: ZAHLUNG-2026-61993
+Ausführungstag: 06.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

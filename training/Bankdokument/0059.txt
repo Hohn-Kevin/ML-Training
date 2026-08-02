@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: David Hoffmann
+Auftraggeber-IBAN: DE17307907941997925609
+Empfänger: Stadtgrün GmbH | IBAN DE43854695063749135730
+Betrag: 8.385,73 EUR
+Verwendungszweck: ZAHLUNG-2023-48075
+Ausführungstag: 20.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

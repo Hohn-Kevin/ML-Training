@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Sven Klein
+Auftraggeber-IBAN: DE55656847230792338393
+Empfänger: Nordlicht GmbH | IBAN DE46470213114969991894
+Betrag: 1.501,30 EUR
+Verwendungszweck: ZAHLUNG-2027-55071
+Ausführungstag: 11.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

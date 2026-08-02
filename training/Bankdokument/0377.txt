@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Sven Weber
+Auftraggeber-IBAN: DE42167655569579455603
+Empfänger: Stadtgrün GmbH | IBAN DE14673915326659335170
+Betrag: 6.263,61 EUR
+Verwendungszweck: ZAHLUNG-2028-11659
+Ausführungstag: 22.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

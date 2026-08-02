@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Ben Koch
+Auftraggeber-IBAN: DE83023878112153689421
+Empfänger: Nordlicht GmbH | IBAN DE57794949552615001547
+Betrag: 6.195,46 EUR
+Verwendungszweck: ZAHLUNG-2025-96510
+Ausführungstag: 02.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

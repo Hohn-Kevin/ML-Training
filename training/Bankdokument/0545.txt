@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Stadtbank
+Kontoinhaber/in: Hasan Klein
+IBAN: DE36488690417468379894 | Auszug 2/2026
+Alter Kontostand: 2.259,43 EUR
+07.07.2026  Überweisung Miete  -2.931,31 EUR
+16.07.2026  Gutschrift  +66,19 EUR
+Neuer Kontostand: 1.926,70 EUR
+Dokument maschinell erstellt.

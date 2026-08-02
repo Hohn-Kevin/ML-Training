@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Nico Meyer
+IBAN: DE70059620456556575721 | Auszug 7/2026
+Alter Kontostand: 7.045,95 EUR
+09.07.2026  Gehaltseingang  -1.203,71 EUR
+27.06.2026  Gutschrift  +1.633,28 EUR
+Neuer Kontostand: 424,56 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Leon Lange
+Auftraggeber-IBAN: DE33601457622773788838
+Empfänger: Wellenform GmbH | IBAN DE36322452607200253510
+Betrag: 5.361,02 EUR
+Verwendungszweck: ZAHLUNG-2026-19550
+Ausführungstag: 11.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+Bürgerbank
+Kontoinhaber/in: Ida Koch
+Kartennummer: **** **** **** 4822
+Zeitraum: 25.06.2026 bis 03.07.2026
+HOTEL Leipzig  36,19 EUR
+BAHN Leipzig  116,25 EUR
+Abrechnungssaldo: 277,75 EUR
+Dokument maschinell erstellt.

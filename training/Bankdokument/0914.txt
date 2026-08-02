@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Sven Peters
+Auftraggeber-IBAN: DE87776580030564603182
+Empfänger: Sonnenfeld Services | IBAN DE89593246908086442120
+Betrag: 4.908,85 EUR
+Verwendungszweck: ZAHLUNG-2026-92265
+Ausführungstag: 16.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Stadtbank
+Kontoinhaber/in: Klara Zimmermann
+IBAN: DE44828264651397082580 | Auszug 9/2026
+Alter Kontostand: 5.306,37 EUR
+24.07.2026  SEPA-Lastschrift Energie  +3.060,84 EUR
+26.07.2026  Gutschrift  -21,98 EUR
+Neuer Kontostand: 2.242,28 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Rana Wolf
+IBAN: DE83847941014891385446 | Auszug 10/2026
+Alter Kontostand: 8.247,79 EUR
+26.07.2026  SEPA-Lastschrift Energie  -79,62 EUR
+27.07.2026  Bargeldauszahlung  -1.540,33 EUR
+Neuer Kontostand: 12.014,34 EUR
+Dokument maschinell erstellt.

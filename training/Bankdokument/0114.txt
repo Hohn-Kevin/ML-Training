@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Elena Schneider
+Auftraggeber-IBAN: DE03799555637779981208
+Empfänger: Alpenstern e.K. | IBAN DE98099068277555876367
+Betrag: 1.603,32 EUR
+Verwendungszweck: ZAHLUNG-2024-88483
+Ausführungstag: 29.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

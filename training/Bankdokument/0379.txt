@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Jonas Wolf
+Auftraggeber-IBAN: DE80496648777794447569
+Empfänger: Elbwerk KG | IBAN DE07092590826082129672
+Betrag: 7.796,44 EUR
+Verwendungszweck: ZAHLUNG-2023-80670
+Ausführungstag: 04.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

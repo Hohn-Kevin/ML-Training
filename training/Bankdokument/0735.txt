@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Paul Meyer
+Auftraggeber-IBAN: DE41284114973418654988
+Empfänger: Hansa Service OHG | IBAN DE40054400594537437208
+Betrag: 5.900,47 EUR
+Verwendungszweck: ZAHLUNG-2027-79033
+Ausführungstag: 02.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Greta Wagner
+Auftraggeber-IBAN: DE19597993661005536965
+Empfänger: Kern & Partner | IBAN DE31140190826793147601
+Betrag: 3.172,92 EUR
+Verwendungszweck: ZAHLUNG-2026-80824
+Ausführungstag: 12.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

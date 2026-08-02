@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Clara Wagner
+Auftraggeber-IBAN: DE41125941790795859355
+Empfänger: Stadtgrün GmbH | IBAN DE17508252824533604318
+Betrag: 6.611,20 EUR
+Verwendungszweck: ZAHLUNG-2024-69121
+Ausführungstag: 04.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

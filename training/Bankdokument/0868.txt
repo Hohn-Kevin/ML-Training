@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Hasan Koch
+Auftraggeber-IBAN: DE22760508026697246249
+Empfänger: Nordlicht GmbH | IBAN DE99179512770043628400
+Betrag: 4.899,13 EUR
+Verwendungszweck: ZAHLUNG-2026-51043
+Ausführungstag: 28.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

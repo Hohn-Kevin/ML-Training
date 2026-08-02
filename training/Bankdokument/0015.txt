@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Elena Hoffmann
+Auftraggeber-IBAN: DE04214388970467554338
+Empfänger: Kontor Sieben GmbH | IBAN DE68918137073567883689
+Betrag: 767,29 EUR
+Verwendungszweck: ZAHLUNG-2027-13774
+Ausführungstag: 26.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

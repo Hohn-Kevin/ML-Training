@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Hasan Weber
+Auftraggeber-IBAN: DE94682026690618865702
+Empfänger: Sonnenfeld Services | IBAN DE48377717203685268066
+Betrag: 5.686,15 EUR
+Verwendungszweck: ZAHLUNG-2023-63434
+Ausführungstag: 24.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

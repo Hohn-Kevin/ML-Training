@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Jonas Krüger
+Auftraggeber-IBAN: DE08044580303790820112
+Empfänger: Nordlicht GmbH | IBAN DE70921405946936874452
+Betrag: 1.219,29 EUR
+Verwendungszweck: ZAHLUNG-2027-56725
+Ausführungstag: 04.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

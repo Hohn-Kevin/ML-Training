@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Stadtbank
+Kontoinhaber/in: Felix Becker
+IBAN: DE94800218429482304810 | Auszug 10/2026
+Alter Kontostand: 867,95 EUR
+27.06.2026  SEPA-Lastschrift Energie  -3.455,42 EUR
+12.07.2026  Bargeldauszahlung  -1.126,94 EUR
+Neuer Kontostand: 13.605,63 EUR
+Dokument maschinell erstellt.

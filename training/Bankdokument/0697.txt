@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Olivia Zimmermann
+Auftraggeber-IBAN: DE30846522706124991527
+Empfänger: Westtor Technik GmbH | IBAN DE73123133100512937126
+Betrag: 3.864,14 EUR
+Verwendungszweck: ZAHLUNG-2026-39418
+Ausführungstag: 21.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

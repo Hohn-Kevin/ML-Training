@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kern & Partner | Schillerstraße 30, 57704 Dresden
+An: Nico Neumann, Hafenallee 22, 86000 Nürnberg
+Belegnummer RG-2023-31948 vom 05.07.2026
+Verkauf: HotelÜbernachtung
+Zwischensumme: 1.269,75 EUR
+Steueranteil: 88,88 EUR
+GESAMTBETRAG: 1.358,64 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE51066741537398423877

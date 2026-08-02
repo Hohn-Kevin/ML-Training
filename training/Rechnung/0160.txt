@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Morgenrot Handel GmbH | Hafenallee 83, 80444 Hamburg
+An: Rana Schulz, Kirchplatz 159, 99050 Nürnberg
+Belegnummer RG-2026-61806 vom 18.07.2026
+Verkauf: Leuchten
+Zwischensumme: 1.666,28 EUR
+Steueranteil: 316,59 EUR
+GESAMTBETRAG: 1.982,87 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE01514583556169694617

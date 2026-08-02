@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Schillerstraße 189, 59652 Hannover
+An: Greta Hoffmann, Bahnhofstraße 91, 83323 Leipzig
+Belegnummer RG-2028-24508 vom 20.07.2026
+Verkauf: Reinigungsmittel
+Zwischensumme: 3.794,10 EUR
+Steueranteil: 265,59 EUR
+GESAMTBETRAG: 4.059,69 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE95845721271863826836

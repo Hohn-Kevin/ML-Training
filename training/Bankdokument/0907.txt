@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Greta Schneider
+Auftraggeber-IBAN: DE81429925032662359765
+Empfänger: Kontor Sieben GmbH | IBAN DE32126300635346935933
+Betrag: 3.751,31 EUR
+Verwendungszweck: ZAHLUNG-2028-12197
+Ausführungstag: 18.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

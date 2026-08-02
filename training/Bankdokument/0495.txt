@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Tina Klein
+IBAN: DE27395323649106422278 | Auszug 6/2026
+Alter Kontostand: 3.837,69 EUR
+01.07.2026  Überweisung Miete  +2.442,19 EUR
+25.07.2026  Online-Überweisung  +1.330,74 EUR
+Neuer Kontostand: 13.908,76 EUR
+Dokument maschinell erstellt.

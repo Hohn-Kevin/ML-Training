@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: David Schneider
+Auftraggeber-IBAN: DE58255436490600888462
+Empfänger: Westtor Technik GmbH | IBAN DE45682278678580486234
+Betrag: 1.316,52 EUR
+Verwendungszweck: ZAHLUNG-2024-23488
+Ausführungstag: 28.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Ida Wagner
+Auftraggeber-IBAN: DE02621959242102313303
+Empfänger: Hansa Service OHG | IBAN DE51171625299922586736
+Betrag: 523,33 EUR
+Verwendungszweck: ZAHLUNG-2025-12330
+Ausführungstag: 17.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

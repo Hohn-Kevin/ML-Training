@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Ida Schneider
+Auftraggeber-IBAN: DE58414412693559592082
+Empfänger: Rheinblick AG | IBAN DE60278981891309793296
+Betrag: 1.091,97 EUR
+Verwendungszweck: ZAHLUNG-2024-69057
+Ausführungstag: 28.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

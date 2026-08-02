@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: David Schulz
+Auftraggeber-IBAN: DE23306450319930998238
+Empfänger: Wellenform GmbH | IBAN DE80771528184656627684
+Betrag: 3.944,70 EUR
+Verwendungszweck: ZAHLUNG-2026-41856
+Ausführungstag: 20.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

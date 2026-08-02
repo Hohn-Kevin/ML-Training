@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Hasan Neumann
+Auftraggeber-IBAN: DE04115892498182971973
+Empfänger: Alpenstern e.K. | IBAN DE99787390393383862172
+Betrag: 2.741,67 EUR
+Verwendungszweck: ZAHLUNG-2028-30697
+Ausführungstag: 01.08.2026 | Status: gebucht
+Dokument maschinell erstellt.

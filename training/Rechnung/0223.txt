@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Stadtgrün GmbH | Hauptstraße 111, 17503 Potsdam
+An: Felix Fischer, Rosenweg 123, 54842 Kiel
+Belegnummer RG-2024-68665 vom 16.07.2026
+Verkauf: Leuchten
+Zwischensumme: 3.015,55 EUR
+Steueranteil: 572,95 EUR
+GESAMTBETRAG: 3.588,50 EUR
+Bitte bis 16.08.2026 Überweisen.
+IBAN: DE89058540133247849996

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Clara Klein
+IBAN: DE62922296395623528877 | Auszug 7/2026
+Alter Kontostand: 6.469,84 EUR
+02.07.2026  Kartenzahlung Supermarkt  -2.923,08 EUR
+31.07.2026  Dauerauftrag  -1.729,99 EUR
+Neuer Kontostand: -671,40 EUR
+Dokument maschinell erstellt.

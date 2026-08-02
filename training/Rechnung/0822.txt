@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Stadtgrün GmbH | Ahornweg 142, 40943 Dortmund
+An: Tina Hohn, Kirchplatz 11, 88329 Stuttgart
+Belegnummer RG-2023-22610 vom 14.06.2026
+Verkauf: Softwarelizenz
+Zwischensumme: 4.120,95 EUR
+Steueranteil: 782,98 EUR
+GESAMTBETRAG: 4.903,93 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE79372511904079448517

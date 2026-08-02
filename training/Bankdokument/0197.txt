@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Olivia Zimmermann
+IBAN: DE92495286167298319188 | Auszug 11/2026
+Alter Kontostand: -1.262,11 EUR
+25.07.2026  SEPA-Lastschrift Energie  -295,87 EUR
+05.07.2026  Bargeldauszahlung  +18,31 EUR
+Neuer Kontostand: 11.863,87 EUR
+Dokument maschinell erstellt.

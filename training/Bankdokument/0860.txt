@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Leon Schmidt
+Auftraggeber-IBAN: DE34263255704214665283
+Empfänger: Stadtgrün GmbH | IBAN DE59974158677648766718
+Betrag: 4.929,07 EUR
+Verwendungszweck: ZAHLUNG-2026-35816
+Ausführungstag: 12.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

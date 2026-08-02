@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Rana Krüger
+Auftraggeber-IBAN: DE32831423046614648459
+Empfänger: Sonnenfeld Services | IBAN DE88903660929405555952
+Betrag: 1.348,22 EUR
+Verwendungszweck: ZAHLUNG-2025-20016
+Ausführungstag: 25.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

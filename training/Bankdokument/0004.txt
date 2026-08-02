@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Yusuf Koch
+Auftraggeber-IBAN: DE66227138819296985419
+Empfänger: Stadtgrün GmbH | IBAN DE38253859224530377545
+Betrag: 2.641,60 EUR
+Verwendungszweck: ZAHLUNG-2025-81340
+Ausführungstag: 27.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

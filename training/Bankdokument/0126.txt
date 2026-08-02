@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: David Hohn
+IBAN: DE07284266357812715440 | Auszug 3/2026
+Alter Kontostand: 10.742,32 EUR
+20.07.2026  Gehaltseingang  +339,04 EUR
+24.07.2026  Dauerauftrag  -60,83 EUR
+Neuer Kontostand: 163,35 EUR
+Dokument maschinell erstellt.

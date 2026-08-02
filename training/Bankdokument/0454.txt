@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Rana Klein
+Auftraggeber-IBAN: DE87648800255959440946
+Empfänger: Westtor Technik GmbH | IBAN DE69441610007588552122
+Betrag: 2.472,26 EUR
+Verwendungszweck: ZAHLUNG-2026-64121
+Ausführungstag: 30.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

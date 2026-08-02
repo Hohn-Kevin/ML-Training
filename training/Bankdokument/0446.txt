@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Paul Klein
+Auftraggeber-IBAN: DE59871973393027919870
+Empfänger: Morgenrot Handel GmbH | IBAN DE68409894468132617666
+Betrag: 8.222,13 EUR
+Verwendungszweck: ZAHLUNG-2025-50919
+Ausführungstag: 11.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Greta Schneider
+Auftraggeber-IBAN: DE94717810982680298426
+Empfänger: Wellenform GmbH | IBAN DE08642874068129206884
+Betrag: 3.594,43 EUR
+Verwendungszweck: ZAHLUNG-2026-70275
+Ausführungstag: 08.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

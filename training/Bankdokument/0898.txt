@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Hasan Klein
+Auftraggeber-IBAN: DE13223380470782238567
+Empfänger: Sonnenfeld Services | IBAN DE92440112872399799471
+Betrag: 6.037,46 EUR
+Verwendungszweck: ZAHLUNG-2026-95584
+Ausführungstag: 03.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

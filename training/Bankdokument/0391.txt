@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Sven Keller
+IBAN: DE29656863049739612436 | Auszug 2/2026
+Alter Kontostand: -984,37 EUR
+24.07.2026  Überweisung Miete  -2.267,70 EUR
+17.07.2026  Online-Überweisung  -666,41 EUR
+Neuer Kontostand: 760,03 EUR
+Dokument maschinell erstellt.

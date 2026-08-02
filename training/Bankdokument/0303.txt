@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Nico Meyer
+IBAN: DE98766862598349134039 | Auszug 6/2026
+Alter Kontostand: 8.707,40 EUR
+20.07.2026  Kartenzahlung Supermarkt  +1.930,73 EUR
+25.07.2026  Gutschrift  -574,25 EUR
+Neuer Kontostand: 11.927,34 EUR
+Dokument maschinell erstellt.

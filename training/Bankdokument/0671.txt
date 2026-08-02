@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Tina Wolf
+Auftraggeber-IBAN: DE69051398616653214363
+Empfänger: Wellenform GmbH | IBAN DE29094669391797624193
+Betrag: 5.148,40 EUR
+Verwendungszweck: ZAHLUNG-2027-46665
+Ausführungstag: 24.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Olivia Meyer
+Auftraggeber-IBAN: DE35857739140895982621
+Empfänger: Westtor Technik GmbH | IBAN DE08403578750208117443
+Betrag: 7.311,65 EUR
+Verwendungszweck: ZAHLUNG-2028-44241
+Ausführungstag: 09.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

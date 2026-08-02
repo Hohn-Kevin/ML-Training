@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Greta Neumann
+Auftraggeber-IBAN: DE29866293442072691547
+Empfänger: Kontor Sieben GmbH | IBAN DE60526003833000754846
+Betrag: 4.840,77 EUR
+Verwendungszweck: ZAHLUNG-2028-59123
+Ausführungstag: 19.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

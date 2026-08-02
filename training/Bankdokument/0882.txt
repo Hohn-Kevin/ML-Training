@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Ben Richter
+Auftraggeber-IBAN: DE90202942783921812626
+Empfänger: Westtor Technik GmbH | IBAN DE86960560504773385899
+Betrag: 6.841,33 EUR
+Verwendungszweck: ZAHLUNG-2025-88344
+Ausführungstag: 26.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

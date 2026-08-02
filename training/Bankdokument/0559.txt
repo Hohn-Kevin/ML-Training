@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Ben Keller
+Auftraggeber-IBAN: DE71529210358025644306
+Empfänger: Alpenstern e.K. | IBAN DE78024949288451701796
+Betrag: 5.381,63 EUR
+Verwendungszweck: ZAHLUNG-2028-53286
+Ausführungstag: 26.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

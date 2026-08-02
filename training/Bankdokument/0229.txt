@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Yusuf Klein
+Auftraggeber-IBAN: DE04968419038458440420
+Empfänger: Kontor Sieben GmbH | IBAN DE55609780422566139142
+Betrag: 8.093,64 EUR
+Verwendungszweck: ZAHLUNG-2023-41203
+Ausführungstag: 18.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

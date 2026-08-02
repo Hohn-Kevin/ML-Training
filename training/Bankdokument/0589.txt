@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Greta Krüger
+Auftraggeber-IBAN: DE41414500371530329872
+Empfänger: Sonnenfeld Services | IBAN DE14778836590983029173
+Betrag: 3.702,86 EUR
+Verwendungszweck: ZAHLUNG-2023-34405
+Ausführungstag: 03.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

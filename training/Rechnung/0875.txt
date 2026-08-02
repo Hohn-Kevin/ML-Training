@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Hafenallee 121, 71227 Stuttgart
+An: Leon Keller, Rosenweg 64, 93152 Potsdam
+Belegnummer RG-2026-37412 vom 28.04.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 1.073,45 EUR
+Steueranteil: 75,14 EUR
+GESAMTBETRAG: 1.148,60 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE34160120313127497971

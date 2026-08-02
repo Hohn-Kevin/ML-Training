@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Stadtgrün GmbH | Lindenweg 151, 87638 Nürnberg
+An: Yusuf Keller, Hauptstraße 106, 70102 Stuttgart
+Belegnummer RG-2025-45380 vom 24.07.2026
+Verkauf: Ersatzteile
+Zwischensumme: 749,48 EUR
+Steueranteil: 142,40 EUR
+GESAMTBETRAG: 891,88 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE35128792505461089465

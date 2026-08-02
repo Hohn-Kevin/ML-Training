@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Mara Klein
+Auftraggeber-IBAN: DE20025631215471086417
+Empfänger: Alpenstern e.K. | IBAN DE67390382205336416733
+Betrag: 5.674,87 EUR
+Verwendungszweck: ZAHLUNG-2023-90823
+Ausführungstag: 21.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

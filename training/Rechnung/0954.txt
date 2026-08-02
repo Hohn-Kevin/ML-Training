@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Hafenallee 101, 38678 Leipzig
+An: Olivia Lange, Parkallee 26, 59659 Mainz
+Belegnummer RG-2024-13875 vom 11.07.2026
+Verkauf: Druckerpapier
+Zwischensumme: 2.123,93 EUR
+Steueranteil: 403,55 EUR
+GESAMTBETRAG: 2.527,47 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE54665995073656093140

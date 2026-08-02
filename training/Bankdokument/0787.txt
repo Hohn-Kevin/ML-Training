@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Sven Richter
+Auftraggeber-IBAN: DE43295167568417774317
+Empfänger: Stadtgrün GmbH | IBAN DE42003166286582832736
+Betrag: 8.707,04 EUR
+Verwendungszweck: ZAHLUNG-2028-14027
+Ausführungstag: 24.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

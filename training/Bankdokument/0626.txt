@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Sven Fischer
+Auftraggeber-IBAN: DE63167066897065230178
+Empfänger: Alpenstern e.K. | IBAN DE38231511579199917866
+Betrag: 3.322,55 EUR
+Verwendungszweck: ZAHLUNG-2023-49538
+Ausführungstag: 17.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

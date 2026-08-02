@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Tina Hohn
+Auftraggeber-IBAN: DE31595851131909113119
+Empfänger: Nordlicht GmbH | IBAN DE22230919940973170622
+Betrag: 597,57 EUR
+Verwendungszweck: ZAHLUNG-2028-47363
+Ausführungstag: 22.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

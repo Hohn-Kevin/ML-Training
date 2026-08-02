@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Olivia Becker
+IBAN: DE26498596993642607299 | Auszug 3/2026
+Alter Kontostand: -883,75 EUR
+21.07.2026  SEPA-Lastschrift Energie  +2.354,44 EUR
+12.07.2026  Bargeldauszahlung  -352,84 EUR
+Neuer Kontostand: 2.408,09 EUR
+Dokument maschinell erstellt.

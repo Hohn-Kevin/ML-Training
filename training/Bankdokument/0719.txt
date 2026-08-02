@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Rana Krüger
+Auftraggeber-IBAN: DE06408210825577678855
+Empfänger: Rheinblick AG | IBAN DE22636685895628445329
+Betrag: 410,72 EUR
+Verwendungszweck: ZAHLUNG-2024-20121
+Ausführungstag: 14.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

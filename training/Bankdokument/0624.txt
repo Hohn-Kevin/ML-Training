@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Yusuf Wolf
+IBAN: DE43684370075174609954 | Auszug 11/2026
+Alter Kontostand: 9.580,85 EUR
+31.07.2026  Überweisung Miete  -1.853,87 EUR
+26.07.2026  Dauerauftrag  -793,05 EUR
+Neuer Kontostand: 11.975,98 EUR
+Dokument maschinell erstellt.

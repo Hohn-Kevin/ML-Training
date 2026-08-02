@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Hasan Schmidt
+Auftraggeber-IBAN: DE00901145140568462572
+Empfänger: Wellenform GmbH | IBAN DE74333324858815396124
+Betrag: 4.231,60 EUR
+Verwendungszweck: ZAHLUNG-2027-90143
+Ausführungstag: 20.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

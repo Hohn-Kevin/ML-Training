@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Schillerstraße 70, 80969 Essen
+An: Ben Klein, Bahnhofstraße 34, 22872 Hannover
+Belegnummer RG-2024-23465 vom 02.07.2026
+Verkauf: Werkzeugset
+Zwischensumme: 836,85 EUR
+Steueranteil: 58,58 EUR
+GESAMTBETRAG: 895,43 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE81320450586135368149

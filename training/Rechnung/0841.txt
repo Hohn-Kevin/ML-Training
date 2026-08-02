@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Kirchplatz 4, 19243 Kiel
+An: Mara Fischer, Schillerstraße 44, 64280 Frankfurt am Main
+Belegnummer RG-2027-33874 vom 12.07.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 1.119,26 EUR
+Steueranteil: 78,35 EUR
+GESAMTBETRAG: 1.197,60 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE01118877805190887022

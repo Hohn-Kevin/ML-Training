@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Anna Lange
+Auftraggeber-IBAN: DE73491625438310685214
+Empfänger: Westtor Technik GmbH | IBAN DE03310780580734899210
+Betrag: 8.670,82 EUR
+Verwendungszweck: ZAHLUNG-2025-52334
+Ausführungstag: 13.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

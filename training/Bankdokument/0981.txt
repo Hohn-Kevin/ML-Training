@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Felix Lange
+IBAN: DE10956385226591075744 | Auszug 8/2026
+Alter Kontostand: -1.860,75 EUR
+22.07.2026  Gehaltseingang  +3.214,39 EUR
+02.07.2026  Dauerauftrag  +1.440,79 EUR
+Neuer Kontostand: 13.392,87 EUR
+Dokument maschinell erstellt.

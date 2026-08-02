@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Anna Neumann
+Auftraggeber-IBAN: DE28243201996242935192
+Empfänger: Westtor Technik GmbH | IBAN DE92355205029186406490
+Betrag: 1.669,78 EUR
+Verwendungszweck: ZAHLUNG-2024-22777
+Ausführungstag: 21.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

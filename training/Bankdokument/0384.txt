@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Klara Weber
+Auftraggeber-IBAN: DE67411306772699511944
+Empfänger: Rheinblick AG | IBAN DE00704982556694636943
+Betrag: 8.596,12 EUR
+Verwendungszweck: ZAHLUNG-2024-97947
+Ausführungstag: 21.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

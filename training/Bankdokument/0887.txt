@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Nico Schmidt
+Auftraggeber-IBAN: DE75955875511478763348
+Empfänger: Rheinblick AG | IBAN DE05669064345924031268
+Betrag: 5.445,16 EUR
+Verwendungszweck: ZAHLUNG-2025-33480
+Ausführungstag: 02.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Clara Schmidt
+IBAN: DE68045177897787027683 | Auszug 6/2026
+Alter Kontostand: 6.605,85 EUR
+29.06.2026  Kartenzahlung Supermarkt  -2.628,62 EUR
+04.07.2026  Gutschrift  -510,69 EUR
+Neuer Kontostand: 12.991,99 EUR
+Dokument maschinell erstellt.

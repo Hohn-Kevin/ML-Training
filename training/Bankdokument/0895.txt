@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Stadtbank
+Kontoinhaber/in: Nico Lange
+IBAN: DE58148909088503881742 | Auszug 1/2026
+Alter Kontostand: 7.105,13 EUR
+29.07.2026  Überweisung Miete  -1.591,74 EUR
+20.07.2026  Bargeldauszahlung  +665,21 EUR
+Neuer Kontostand: 14.832,42 EUR
+Dokument maschinell erstellt.

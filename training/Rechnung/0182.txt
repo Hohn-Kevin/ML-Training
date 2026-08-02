@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Morgenrot Handel GmbH | Bergweg 31, 14008 München
+An: Clara Meyer, Ahornweg 39, 88085 Leipzig
+Belegnummer RG-2028-47177 vom 25.04.2026
+Verkauf: Ersatzteile
+Zwischensumme: 336,43 EUR
+Steueranteil: 23,55 EUR
+GESAMTBETRAG: 359,98 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE31138193642148781795

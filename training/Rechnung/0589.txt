@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Nordlicht GmbH | Rosenweg 172, 36364 Frankfurt am Main
+An: Tina Hohn, Hauptstraße 101, 95772 Essen
+Belegnummer RG-2026-81999 vom 06.07.2026
+Verkauf: Büromaterial
+Zwischensumme: 3.402,56 EUR
+Steueranteil: 646,49 EUR
+GESAMTBETRAG: 4.049,05 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE71255023356463897990

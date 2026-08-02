@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Ben Keller
+IBAN: DE09517544128163744104 | Auszug 5/2026
+Alter Kontostand: 10.584,04 EUR
+13.07.2026  SEPA-Lastschrift Energie  +1.053,35 EUR
+02.07.2026  Gutschrift  +13,26 EUR
+Neuer Kontostand: 5.208,52 EUR
+Dokument maschinell erstellt.

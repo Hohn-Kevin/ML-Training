@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Sven Zimmermann
+Auftraggeber-IBAN: DE13955564905550065034
+Empfänger: Morgenrot Handel GmbH | IBAN DE99216323575381593335
+Betrag: 2.348,52 EUR
+Verwendungszweck: ZAHLUNG-2028-60311
+Ausführungstag: 30.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

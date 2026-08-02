@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+Nordbank
+Kontoinhaber/in: Rana Schneider
+Kartennummer: **** **** **** 4912
+Zeitraum: 17.06.2026 bis 01.07.2026
+TANKSTELLE Essen  161,92 EUR
+SUPERMARKT Rostock  104,04 EUR
+Abrechnungssaldo: 556,35 EUR
+Dokument maschinell erstellt.

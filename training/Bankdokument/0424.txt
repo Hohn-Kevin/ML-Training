@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Felix Keller
+Auftraggeber-IBAN: DE17341440224750124450
+Empfänger: Stadtgrün GmbH | IBAN DE57215506129978538762
+Betrag: 5.555,44 EUR
+Verwendungszweck: ZAHLUNG-2028-74756
+Ausführungstag: 07.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

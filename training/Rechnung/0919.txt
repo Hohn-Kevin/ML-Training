@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Hafenallee 2, 26650 Stuttgart
+An: Clara Schmidt, Marktstraße 169, 82174 Berlin
+Belegnummer RG-2026-39717 vom 03.05.2026
+Verkauf: Transportleistung
+Zwischensumme: 2.624,61 EUR
+Steueranteil: 498,68 EUR
+GESAMTBETRAG: 3.123,28 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE16272328264930338144

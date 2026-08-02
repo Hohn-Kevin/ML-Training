@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Anna Klein
+Auftraggeber-IBAN: DE68515657514421671341
+Empfänger: Westtor Technik GmbH | IBAN DE73963327288475125884
+Betrag: 7.731,10 EUR
+Verwendungszweck: ZAHLUNG-2028-79660
+Ausführungstag: 03.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

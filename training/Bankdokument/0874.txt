@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Paul Peters
+Auftraggeber-IBAN: DE39422815602791290073
+Empfänger: Wellenform GmbH | IBAN DE40837341612065262253
+Betrag: 1.229,16 EUR
+Verwendungszweck: ZAHLUNG-2023-10330
+Ausführungstag: 10.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

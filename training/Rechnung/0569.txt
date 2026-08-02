@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Schillerstraße 6, 50147 Hannover
+An: Mara Neumann, Kirchplatz 137, 10115 Dresden
+Belegnummer RG-2023-77632 vom 15.05.2026
+Verkauf: Büromaterial
+Zwischensumme: 551,46 EUR
+Steueranteil: 104,78 EUR
+GESAMTBETRAG: 656,24 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE91091683483528464580

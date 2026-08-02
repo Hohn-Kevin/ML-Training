@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Mara Wolf
+Auftraggeber-IBAN: DE20205423861094275083
+Empfänger: Nordlicht GmbH | IBAN DE94811521216052755628
+Betrag: 2.197,65 EUR
+Verwendungszweck: ZAHLUNG-2028-72233
+Ausführungstag: 29.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

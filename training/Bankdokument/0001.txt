@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Ben Lange
+Auftraggeber-IBAN: DE57712789726980387733
+Empfänger: Morgenrot Handel GmbH | IBAN DE74488666078773853319
+Betrag: 3.242,21 EUR
+Verwendungszweck: ZAHLUNG-2026-27313
+Ausführungstag: 16.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Nico Keller
+Auftraggeber-IBAN: DE58873901056712259366
+Empfänger: Kontor Sieben GmbH | IBAN DE40940083578041415002
+Betrag: 2.118,83 EUR
+Verwendungszweck: ZAHLUNG-2027-29399
+Ausführungstag: 22.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

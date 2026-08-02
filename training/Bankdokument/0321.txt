@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Anna Zimmermann
+IBAN: DE75137196505135808337 | Auszug 3/2026
+Alter Kontostand: 6.520,95 EUR
+29.07.2026  SEPA-Lastschrift Energie  +27,09 EUR
+07.07.2026  Bargeldauszahlung  +1.787,05 EUR
+Neuer Kontostand: 4.072,40 EUR
+Dokument maschinell erstellt.

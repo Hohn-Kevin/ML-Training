@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Wellenform GmbH | Lindenweg 132, 67473 Essen
+An: Nico Peters, Hauptstraße 112, 68535 Mainz
+Belegnummer RG-2023-31846 vom 25.04.2026
+Verkauf: Leuchten
+Zwischensumme: 1.280,80 EUR
+Steueranteil: 243,35 EUR
+GESAMTBETRAG: 1.524,15 EUR
+Bitte bis 14.09.2026 Überweisen.
+IBAN: DE11597158707770810418

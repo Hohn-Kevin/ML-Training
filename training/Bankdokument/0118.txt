@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Anna Schneider
+IBAN: DE88410751027009764465 | Auszug 10/2026
+Alter Kontostand: 8.060,37 EUR
+15.07.2026  Überweisung Miete  -950,45 EUR
+30.07.2026  Dauerauftrag  -1.674,36 EUR
+Neuer Kontostand: 7.412,67 EUR
+Dokument maschinell erstellt.

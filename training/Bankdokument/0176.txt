@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Clara Peters
+Auftraggeber-IBAN: DE21595248681888264787
+Empfänger: Morgenrot Handel GmbH | IBAN DE89149598794552794116
+Betrag: 893,56 EUR
+Verwendungszweck: ZAHLUNG-2024-36053
+Ausführungstag: 03.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

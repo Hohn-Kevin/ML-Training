@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Hasan Schneider
+IBAN: DE17254783127957188660 | Auszug 6/2026
+Alter Kontostand: -785,80 EUR
+10.07.2026  Gehaltseingang  -1.610,49 EUR
+04.07.2026  Dauerauftrag  -958,12 EUR
+Neuer Kontostand: 14.069,34 EUR
+Dokument maschinell erstellt.

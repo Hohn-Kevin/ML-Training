@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Wellenform GmbH | Lindenweg 9, 76729 Köln
+An: Felix Koch, Parkallee 27, 74057 Potsdam
+Belegnummer RG-2028-53392 vom 11.07.2026
+Verkauf: Wartungspauschale
+Zwischensumme: 550,69 EUR
+Steueranteil: 38,55 EUR
+GESAMTBETRAG: 589,24 EUR
+Bitte bis 25.08.2026 Überweisen.
+IBAN: DE08030863728970690299

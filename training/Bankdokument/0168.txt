@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Tina Wagner
+Auftraggeber-IBAN: DE21326865218696304605
+Empfänger: Kern & Partner | IBAN DE84757733454105741896
+Betrag: 4.167,43 EUR
+Verwendungszweck: ZAHLUNG-2024-44378
+Ausführungstag: 01.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

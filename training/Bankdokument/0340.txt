@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Ida Becker
+Auftraggeber-IBAN: DE05555571792676744833
+Empfänger: Alpenstern e.K. | IBAN DE31602208831946669037
+Betrag: 7.676,16 EUR
+Verwendungszweck: ZAHLUNG-2026-38383
+Ausführungstag: 31.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

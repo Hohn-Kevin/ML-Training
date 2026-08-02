@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Nico Hoffmann
+Auftraggeber-IBAN: DE62091201287331794202
+Empfänger: Morgenrot Handel GmbH | IBAN DE37438472225174481904
+Betrag: 6.552,32 EUR
+Verwendungszweck: ZAHLUNG-2025-79799
+Ausführungstag: 09.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

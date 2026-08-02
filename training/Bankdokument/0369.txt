@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Nico Schmidt
+Auftraggeber-IBAN: DE93884419746941905318
+Empfänger: Alpenstern e.K. | IBAN DE23805189581854734935
+Betrag: 2.828,39 EUR
+Verwendungszweck: ZAHLUNG-2023-71755
+Ausführungstag: 07.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

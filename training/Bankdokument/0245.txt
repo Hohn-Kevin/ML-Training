@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Felix Fischer
+Auftraggeber-IBAN: DE10033542008433265285
+Empfänger: Sonnenfeld Services | IBAN DE96937022199473918973
+Betrag: 6.431,17 EUR
+Verwendungszweck: ZAHLUNG-2028-45414
+Ausführungstag: 03.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

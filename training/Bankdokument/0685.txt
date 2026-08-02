@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Ben Weber
+Auftraggeber-IBAN: DE50929832820387095464
+Empfänger: Wellenform GmbH | IBAN DE30128183054978642817
+Betrag: 2.366,40 EUR
+Verwendungszweck: ZAHLUNG-2023-67588
+Ausführungstag: 27.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

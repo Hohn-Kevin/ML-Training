@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Elena Becker
+Auftraggeber-IBAN: DE81197938309390712109
+Empfänger: Hansa Service OHG | IBAN DE75353586241717807491
+Betrag: 3.397,68 EUR
+Verwendungszweck: ZAHLUNG-2023-87692
+Ausführungstag: 18.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

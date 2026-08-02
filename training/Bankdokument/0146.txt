@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Ida Fischer
+Auftraggeber-IBAN: DE30747176171584916897
+Empfänger: Kern & Partner | IBAN DE81753649698851557663
+Betrag: 8.679,03 EUR
+Verwendungszweck: ZAHLUNG-2027-99375
+Ausführungstag: 16.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+Nordbank
+Kontoinhaber/in: Ida Richter
+Kartennummer: **** **** **** 8866
+Zeitraum: 12.06.2026 bis 09.07.2026
+TANKSTELLE Frankfurt am Main  348,62 EUR
+BAHN Leipzig  270,49 EUR
+Abrechnungssaldo: 1.403,47 EUR
+Dokument maschinell erstellt.

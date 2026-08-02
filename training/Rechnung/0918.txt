@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Bergweg 164, 39256 Mainz
+An: Jonas Schulz, Schillerstraße 156, 39317 Essen
+Belegnummer RG-2026-45361 vom 18.05.2026
+Verkauf: Büromaterial
+Zwischensumme: 3.422,09 EUR
+Steueranteil: 239,55 EUR
+GESAMTBETRAG: 3.661,64 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE87428224077021612645

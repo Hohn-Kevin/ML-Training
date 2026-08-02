@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Nico Krüger
+Auftraggeber-IBAN: DE04224616191003382621
+Empfänger: Kontor Sieben GmbH | IBAN DE50115398146624339374
+Betrag: 6.700,93 EUR
+Verwendungszweck: ZAHLUNG-2023-82584
+Ausführungstag: 19.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

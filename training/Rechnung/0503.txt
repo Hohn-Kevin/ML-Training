@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Kirchplatz 182, 10366 Potsdam
+An: Paul Lange, Ahornweg 46, 55731 Köln
+Belegnummer RG-2028-26307 vom 06.06.2026
+Verkauf: HotelÜbernachtung
+Zwischensumme: 1.696,73 EUR
+Steueranteil: 322,38 EUR
+GESAMTBETRAG: 2.019,11 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE29050668084694086334

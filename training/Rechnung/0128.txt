@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Hafenallee 97, 39082 Kiel
+An: Mara Meyer, Ahornweg 34, 56917 Bremen
+Belegnummer RG-2026-58130 vom 27.06.2026
+Verkauf: Transportleistung
+Zwischensumme: 502,66 EUR
+Steueranteil: 95,50 EUR
+GESAMTBETRAG: 598,16 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE08928227428182457949

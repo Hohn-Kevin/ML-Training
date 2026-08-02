@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Anna Lange
+Auftraggeber-IBAN: DE67185226168664577387
+Empfänger: Kern & Partner | IBAN DE65230607742601140841
+Betrag: 3.581,14 EUR
+Verwendungszweck: ZAHLUNG-2023-42796
+Ausführungstag: 21.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

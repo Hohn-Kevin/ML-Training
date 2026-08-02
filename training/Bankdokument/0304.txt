@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Olivia Koch
+Auftraggeber-IBAN: DE52983365355634757239
+Empfänger: Stadtgrün GmbH | IBAN DE03475978181315555177
+Betrag: 7.125,61 EUR
+Verwendungszweck: ZAHLUNG-2025-56278
+Ausführungstag: 18.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

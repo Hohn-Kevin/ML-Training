@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Nico Zimmermann
+IBAN: DE77262193859063658870 | Auszug 10/2026
+Alter Kontostand: 5.275,36 EUR
+07.07.2026  Überweisung Miete  -642,85 EUR
+13.07.2026  Dauerauftrag  -492,89 EUR
+Neuer Kontostand: 11.612,33 EUR
+Dokument maschinell erstellt.

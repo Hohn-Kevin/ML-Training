@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Sven Wagner
+IBAN: DE78240195482191672878 | Auszug 7/2026
+Alter Kontostand: -338,23 EUR
+14.07.2026  SEPA-Lastschrift Energie  -1.113,76 EUR
+19.07.2026  Bargeldauszahlung  -951,04 EUR
+Neuer Kontostand: 11.714,60 EUR
+Dokument maschinell erstellt.

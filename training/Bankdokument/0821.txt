@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Felix Meyer
+IBAN: DE13319060250372358281 | Auszug 4/2026
+Alter Kontostand: 7.743,61 EUR
+04.07.2026  SEPA-Lastschrift Energie  +650,13 EUR
+04.07.2026  Gutschrift  -573,66 EUR
+Neuer Kontostand: 6.218,66 EUR
+Dokument maschinell erstellt.

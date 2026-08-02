@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Yusuf Weber
+Kartennummer: **** **** **** 7136
+Zeitraum: 26.06.2026 bis 11.07.2026
+TANKSTELLE Essen  406,98 EUR
+BAHN Frankfurt am Main  25,13 EUR
+Abrechnungssaldo: 100,27 EUR
+Dokument maschinell erstellt.

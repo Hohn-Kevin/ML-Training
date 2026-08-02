@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Tina Lange
+Auftraggeber-IBAN: DE30264397915689338002
+Empfänger: Nordlicht GmbH | IBAN DE18594034103727578002
+Betrag: 8.512,22 EUR
+Verwendungszweck: ZAHLUNG-2026-97023
+Ausführungstag: 07.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

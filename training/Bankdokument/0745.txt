@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Paul Lange
+Auftraggeber-IBAN: DE55809060901539870330
+Empfänger: Hansa Service OHG | IBAN DE88598261402329995212
+Betrag: 5.563,93 EUR
+Verwendungszweck: ZAHLUNG-2025-87995
+Ausführungstag: 08.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

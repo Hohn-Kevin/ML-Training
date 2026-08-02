@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Jonas Wolf
+IBAN: DE28717510387287949902 | Auszug 3/2026
+Alter Kontostand: 11.413,18 EUR
+28.07.2026  SEPA-Lastschrift Energie  +2.903,45 EUR
+28.06.2026  Bargeldauszahlung  -1.119,08 EUR
+Neuer Kontostand: 11.184,71 EUR
+Dokument maschinell erstellt.

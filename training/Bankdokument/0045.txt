@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Bürgerbank
+Kontoinhaber/in: Clara Weber
+IBAN: DE37259930544959939599 | Auszug 8/2026
+Alter Kontostand: 7.914,51 EUR
+02.07.2026  Gehaltseingang  +929,07 EUR
+12.07.2026  Bargeldauszahlung  -1.445,85 EUR
+Neuer Kontostand: 2.039,88 EUR
+Dokument maschinell erstellt.

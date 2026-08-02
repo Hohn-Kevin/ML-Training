@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Tina Klein
+Auftraggeber-IBAN: DE24763211308731478736
+Empfänger: Sonnenfeld Services | IBAN DE76875208263344893916
+Betrag: 1.142,86 EUR
+Verwendungszweck: ZAHLUNG-2025-86135
+Ausführungstag: 21.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Yusuf Becker
+Auftraggeber-IBAN: DE15516524777964040096
+Empfänger: Kontor Sieben GmbH | IBAN DE06159468484752478915
+Betrag: 2.919,85 EUR
+Verwendungszweck: ZAHLUNG-2023-47948
+Ausführungstag: 14.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

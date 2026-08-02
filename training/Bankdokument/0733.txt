@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Anna Klein
+Auftraggeber-IBAN: DE71982325755551025023
+Empfänger: Nordlicht GmbH | IBAN DE10403719127761445420
+Betrag: 152,05 EUR
+Verwendungszweck: ZAHLUNG-2028-52550
+Ausführungstag: 24.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

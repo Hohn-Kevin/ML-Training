@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Paul Klein
+IBAN: DE88064303826496539004 | Auszug 6/2026
+Alter Kontostand: 1.507,45 EUR
+29.07.2026  SEPA-Lastschrift Energie  -2.631,48 EUR
+02.07.2026  Dauerauftrag  +1.094,41 EUR
+Neuer Kontostand: 2.839,06 EUR
+Dokument maschinell erstellt.

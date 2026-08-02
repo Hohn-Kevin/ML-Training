@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Greta Wolf
+Auftraggeber-IBAN: DE78585227091193228102
+Empfänger: Hansa Service OHG | IBAN DE82610718833696888038
+Betrag: 1.932,00 EUR
+Verwendungszweck: ZAHLUNG-2028-66168
+Ausführungstag: 26.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

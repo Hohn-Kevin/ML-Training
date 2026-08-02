@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Clara Zimmermann
+Auftraggeber-IBAN: DE42985337684057461092
+Empfänger: Alpenstern e.K. | IBAN DE03286997462968854368
+Betrag: 811,28 EUR
+Verwendungszweck: ZAHLUNG-2026-73953
+Ausführungstag: 02.08.2026 | Status: gebucht
+Dokument maschinell erstellt.

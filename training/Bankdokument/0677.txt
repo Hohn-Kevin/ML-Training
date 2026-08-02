@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Olivia Meyer
+IBAN: DE81935674438475682530 | Auszug 11/2026
+Alter Kontostand: 8.119,45 EUR
+22.07.2026  Gehaltseingang  -1.336,02 EUR
+28.06.2026  Bargeldauszahlung  +1.782,28 EUR
+Neuer Kontostand: 7.746,78 EUR
+Dokument maschinell erstellt.

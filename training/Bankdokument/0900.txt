@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Jonas Krüger
+Kartennummer: **** **** **** 7986
+Zeitraum: 05.06.2026 bis 10.07.2026
+RESTAURANT Bremen  178,55 EUR
+BAHN Köln  15,24 EUR
+Abrechnungssaldo: 1.093,50 EUR
+Dokument maschinell erstellt.

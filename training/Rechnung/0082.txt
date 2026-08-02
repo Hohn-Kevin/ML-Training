@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kern & Partner | Marktstraße 34, 30928 Hannover
+An: Hasan Zimmermann, Lindenweg 48, 40920 Nürnberg
+Belegnummer RG-2023-55255 vom 17.05.2026
+Verkauf: Beratungsleistung
+Zwischensumme: 3.453,20 EUR
+Steueranteil: 656,11 EUR
+GESAMTBETRAG: 4.109,31 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE64834889919109492968

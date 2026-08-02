@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Klara Richter
+Auftraggeber-IBAN: DE94417233260402297295
+Empfänger: Nordlicht GmbH | IBAN DE39648179331700036617
+Betrag: 351,86 EUR
+Verwendungszweck: ZAHLUNG-2027-42114
+Ausführungstag: 02.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

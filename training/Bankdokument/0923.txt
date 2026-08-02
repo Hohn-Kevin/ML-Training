@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Mara Krüger
+Auftraggeber-IBAN: DE84909163231313488020
+Empfänger: Rheinblick AG | IBAN DE58951413831692159031
+Betrag: 6.946,27 EUR
+Verwendungszweck: ZAHLUNG-2026-17098
+Ausführungstag: 16.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

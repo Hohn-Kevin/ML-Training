@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Bergweg 107, 94788 Köln
+An: Mara Lange, Bahnhofstraße 116, 24188 Berlin
+Belegnummer RG-2027-28436 vom 21.07.2026
+Verkauf: Softwarelizenz
+Zwischensumme: 4.021,78 EUR
+Steueranteil: 281,52 EUR
+GESAMTBETRAG: 4.303,31 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE40682628626639877208

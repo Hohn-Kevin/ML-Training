@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Morgenrot Handel GmbH | Gartenstraße 86, 24289 Hamburg
+An: Jonas Wolf, Hafenallee 31, 52685 Nürnberg
+Belegnummer RG-2028-75821 vom 19.06.2026
+Verkauf: Ersatzteile
+Zwischensumme: 694,23 EUR
+Steueranteil: 48,60 EUR
+GESAMTBETRAG: 742,83 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE77665541163413266411

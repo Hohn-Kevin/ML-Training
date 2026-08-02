@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Rana Hoffmann
+Auftraggeber-IBAN: DE45163969032077481991
+Empfänger: Wellenform GmbH | IBAN DE64943023106175359301
+Betrag: 5.146,89 EUR
+Verwendungszweck: ZAHLUNG-2026-48162
+Ausführungstag: 02.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

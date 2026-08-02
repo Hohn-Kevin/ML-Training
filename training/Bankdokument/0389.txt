@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Klara Neumann
+Auftraggeber-IBAN: DE49640844905185461318
+Empfänger: Elbwerk KG | IBAN DE22093829086219832177
+Betrag: 8.009,95 EUR
+Verwendungszweck: ZAHLUNG-2023-35748
+Ausführungstag: 29.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

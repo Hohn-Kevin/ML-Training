@@ -1,0 +1,10 @@
+Honorarrechnung
+Wellenform GmbH | Marktstraße 84, 53757 Kiel
+An: Tina Keller, Parkallee 82, 93138 Essen
+Belegnummer RG-2026-69956 vom 20.05.2026
+Abgerechnet wird die Buchhaltung.
+Honorar netto: 1.234,99 EUR
+Mehrwertsteuer: 86,45 EUR
+GESAMTBETRAG: 1.321,44 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE35549177340851778286

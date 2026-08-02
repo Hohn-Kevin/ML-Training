@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Tina Zimmermann
+Auftraggeber-IBAN: DE52544466184613615434
+Empfänger: Stadtgrün GmbH | IBAN DE27620926817814267322
+Betrag: 1.886,75 EUR
+Verwendungszweck: ZAHLUNG-2028-75960
+Ausführungstag: 28.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

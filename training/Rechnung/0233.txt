@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Hafenallee 180, 55246 Hannover
+An: Tina Peters, Bergweg 168, 29622 Mainz
+Belegnummer RG-2027-65294 vom 15.05.2026
+Verkauf: Leuchten
+Zwischensumme: 3.562,65 EUR
+Steueranteil: 676,90 EUR
+GESAMTBETRAG: 4.239,55 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE90727654595029329266

@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Mara Weber
+Auftraggeber-IBAN: DE94658159451457773450
+Empfänger: Stadtgrün GmbH | IBAN DE59748002171251613059
+Betrag: 6.526,22 EUR
+Verwendungszweck: ZAHLUNG-2024-68440
+Ausführungstag: 04.08.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

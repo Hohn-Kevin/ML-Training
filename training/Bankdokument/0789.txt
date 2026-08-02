@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Ida Hohn
+Auftraggeber-IBAN: DE17654056834252038537
+Empfänger: Rheinblick AG | IBAN DE42203367877273213210
+Betrag: 3.453,00 EUR
+Verwendungszweck: ZAHLUNG-2025-11798
+Ausführungstag: 17.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

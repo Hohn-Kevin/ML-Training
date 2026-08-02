@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Felix Meyer
+Auftraggeber-IBAN: DE94874667194699527459
+Empfänger: Morgenrot Handel GmbH | IBAN DE98227811927723039457
+Betrag: 7.562,26 EUR
+Verwendungszweck: ZAHLUNG-2028-63775
+Ausführungstag: 16.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Hasan Hoffmann
+IBAN: DE02239474098769569360 | Auszug 12/2026
+Alter Kontostand: 630,33 EUR
+06.07.2026  Gehaltseingang  +2.898,77 EUR
+17.07.2026  Online-Überweisung  +445,76 EUR
+Neuer Kontostand: -969,34 EUR
+Dokument maschinell erstellt.

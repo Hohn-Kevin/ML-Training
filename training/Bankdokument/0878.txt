@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Ben Koch
+Auftraggeber-IBAN: DE39240867356608406668
+Empfänger: Elbwerk KG | IBAN DE85753463543230266019
+Betrag: 4.269,56 EUR
+Verwendungszweck: ZAHLUNG-2026-41753
+Ausführungstag: 03.08.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

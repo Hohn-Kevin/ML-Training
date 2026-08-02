@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Westtor Technik GmbH | Bergweg 169, 88683 Nürnberg
+An: Leon Schneider, Hauptstraße 78, 10929 Kiel
+Belegnummer RG-2026-34639 vom 02.07.2026
+Verkauf: Druckerpapier
+Zwischensumme: 1.213,45 EUR
+Steueranteil: 230,55 EUR
+GESAMTBETRAG: 1.444,00 EUR
+Vielen Dank für Ihren Auftrag.
+IBAN: DE41099394940229851546

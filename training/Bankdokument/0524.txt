@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Elena Schmidt
+Auftraggeber-IBAN: DE30251778639511222980
+Empfänger: Kern & Partner | IBAN DE40493785237237204686
+Betrag: 8.882,26 EUR
+Verwendungszweck: ZAHLUNG-2023-61691
+Ausführungstag: 03.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

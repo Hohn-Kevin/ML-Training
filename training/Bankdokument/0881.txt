@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Tina Wolf
+Kartennummer: **** **** **** 8067
+Zeitraum: 07.06.2026 bis 26.07.2026
+TANKSTELLE Hamburg  80,88 EUR
+SUPERMARKT Hannover  48,17 EUR
+Abrechnungssaldo: 2.062,40 EUR
+Dokument maschinell erstellt.

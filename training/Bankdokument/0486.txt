@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Nordbank
+Kontoinhaber/in: Ida Krüger
+Auftraggeber-IBAN: DE36125865263789377962
+Empfänger: Kontor Sieben GmbH | IBAN DE94831433023808697423
+Betrag: 1.926,91 EUR
+Verwendungszweck: ZAHLUNG-2026-59716
+Ausführungstag: 07.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

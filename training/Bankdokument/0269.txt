@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: Rana Neumann
+Auftraggeber-IBAN: DE75494435349485274252
+Empfänger: Hansa Service OHG | IBAN DE65773716769603505074
+Betrag: 287,32 EUR
+Verwendungszweck: ZAHLUNG-2024-43941
+Ausführungstag: 22.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

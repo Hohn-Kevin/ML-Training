@@ -1,0 +1,9 @@
+KONTOAUSZUG
+HanseBank
+Kontoinhaber/in: Ben Koch
+IBAN: DE27996769197110594654 | Auszug 6/2026
+Alter Kontostand: 7.262,98 EUR
+02.07.2026  Überweisung Miete  +1.353,78 EUR
+06.07.2026  Online-Überweisung  -757,15 EUR
+Neuer Kontostand: 10.027,11 EUR
+Dokument maschinell erstellt.

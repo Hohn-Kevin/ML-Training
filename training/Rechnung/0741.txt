@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Rheinblick AG | Kirchplatz 113, 89790 Berlin
+An: Jonas Meyer, Hafenallee 68, 35789 Kiel
+Belegnummer RG-2027-60665 vom 19.06.2026
+Verkauf: Softwarelizenz
+Zwischensumme: 2.532,34 EUR
+Steueranteil: 481,15 EUR
+GESAMTBETRAG: 3.013,49 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE34541808508621217405

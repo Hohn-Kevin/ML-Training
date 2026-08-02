@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Leon Neumann
+Auftraggeber-IBAN: DE87941092412752904204
+Empfänger: Hansa Service OHG | IBAN DE33875648369717018095
+Betrag: 289,20 EUR
+Verwendungszweck: ZAHLUNG-2025-15067
+Ausführungstag: 17.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

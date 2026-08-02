@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Mara Richter
+Auftraggeber-IBAN: DE63900472293920988284
+Empfänger: Westtor Technik GmbH | IBAN DE67743352353112913491
+Betrag: 8.553,04 EUR
+Verwendungszweck: ZAHLUNG-2025-76162
+Ausführungstag: 03.08.2026 | Status: gebucht
+Dokument maschinell erstellt.

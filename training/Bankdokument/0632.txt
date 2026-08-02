@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Clara Meyer
+Kartennummer: **** **** **** 8348
+Zeitraum: 14.06.2026 bis 20.07.2026
+HOTEL Potsdam  234,42 EUR
+BAHN Kiel  94,16 EUR
+Abrechnungssaldo: 2.080,07 EUR
+Dokument maschinell erstellt.

@@ -1,0 +1,9 @@
+KREDITKARTENABRECHNUNG
+HanseBank
+Kontoinhaber/in: Clara Neumann
+Kartennummer: **** **** **** 3132
+Zeitraum: 09.06.2026 bis 21.07.2026
+TANKSTELLE Rostock  13,97 EUR
+BAHN Frankfurt am Main  158,92 EUR
+Abrechnungssaldo: 2.147,71 EUR
+Dokument maschinell erstellt.

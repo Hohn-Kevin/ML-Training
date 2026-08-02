@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Gartenstraße 71, 60092 Hannover
+An: Nico Hoffmann, Marktstraße 98, 77361 Stuttgart
+Belegnummer RG-2023-10453 vom 22.07.2026
+Verkauf: Druckerpapier
+Zwischensumme: 2.173,09 EUR
+Steueranteil: 152,12 EUR
+GESAMTBETRAG: 2.325,20 EUR
+Zahlbar innerhalb von 14 Tagen.
+IBAN: DE34546501559562500166

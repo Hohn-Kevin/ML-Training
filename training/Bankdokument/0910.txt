@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Nico Becker
+Auftraggeber-IBAN: DE30278560697360271335
+Empfänger: Stadtgrün GmbH | IBAN DE75482645989065246315
+Betrag: 780,68 EUR
+Verwendungszweck: ZAHLUNG-2028-82975
+Ausführungstag: 23.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

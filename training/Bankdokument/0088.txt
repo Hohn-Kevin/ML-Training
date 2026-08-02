@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Alpen Kreditinstitut
+Kontoinhaber/in: Hasan Richter
+Auftraggeber-IBAN: DE16896756418640544871
+Empfänger: Elbwerk KG | IBAN DE71502982190708127126
+Betrag: 530,43 EUR
+Verwendungszweck: ZAHLUNG-2026-45419
+Ausführungstag: 25.06.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

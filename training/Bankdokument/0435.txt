@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Ben Zimmermann
+Auftraggeber-IBAN: DE29793755980838835699
+Empfänger: Hansa Service OHG | IBAN DE69669579731672892080
+Betrag: 3.467,39 EUR
+Verwendungszweck: ZAHLUNG-2024-84117
+Ausführungstag: 05.07.2026 | Status: gebucht
+Dokument maschinell erstellt.

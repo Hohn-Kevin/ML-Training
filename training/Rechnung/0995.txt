@@ -1,0 +1,10 @@
+Kassenbeleg / Rechnung
+Kontor Sieben GmbH | Rosenweg 57, 41171 Stuttgart
+An: Olivia Schmidt, Parkallee 77, 58898 Berlin
+Belegnummer RG-2024-20102 vom 05.05.2026
+Verkauf: Transportleistung
+Zwischensumme: 4.148,23 EUR
+Steueranteil: 788,16 EUR
+GESAMTBETRAG: 4.936,39 EUR
+Der Betrag wird per Lastschrift eingezogen.
+IBAN: DE34659066720214276375

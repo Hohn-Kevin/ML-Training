@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Rana Schulz
+Auftraggeber-IBAN: DE56813494856692972218
+Empfänger: Kern & Partner | IBAN DE67319195335511234283
+Betrag: 6.345,07 EUR
+Verwendungszweck: ZAHLUNG-2024-79558
+Ausführungstag: 21.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

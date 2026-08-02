@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Clara Wolf
+IBAN: DE81187428782734720512 | Auszug 4/2026
+Alter Kontostand: 1.364,87 EUR
+27.07.2026  Überweisung Miete  +1.995,97 EUR
+27.07.2026  Online-Überweisung  -49,40 EUR
+Neuer Kontostand: 7.017,87 EUR
+Dokument maschinell erstellt.

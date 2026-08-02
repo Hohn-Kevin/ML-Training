@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Hasan Keller
+Auftraggeber-IBAN: DE49956318163144196308
+Empfänger: Alpenstern e.K. | IBAN DE37337713112132253673
+Betrag: 2.045,46 EUR
+Verwendungszweck: ZAHLUNG-2026-31067
+Ausführungstag: 20.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

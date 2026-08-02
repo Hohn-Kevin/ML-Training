@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Bürgerbank
+Kontoinhaber/in: Sven Richter
+Auftraggeber-IBAN: DE50555836792660824910
+Empfänger: Hansa Service OHG | IBAN DE25045749456225268000
+Betrag: 2.420,08 EUR
+Verwendungszweck: ZAHLUNG-2024-81098
+Ausführungstag: 21.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

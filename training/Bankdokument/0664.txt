@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Stadtbank
+Kontoinhaber/in: Leon Wolf
+Auftraggeber-IBAN: DE56885586818959942354
+Empfänger: Wellenform GmbH | IBAN DE03399210933974027790
+Betrag: 5.565,55 EUR
+Verwendungszweck: ZAHLUNG-2024-53407
+Ausführungstag: 18.07.2026 | Status: angenommen
+Dokument maschinell erstellt.

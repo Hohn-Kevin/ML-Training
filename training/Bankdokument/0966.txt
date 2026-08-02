@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: Clara Lange
+IBAN: DE95870641104543109068 | Auszug 2/2026
+Alter Kontostand: 10.510,25 EUR
+29.07.2026  Überweisung Miete  +410,32 EUR
+05.07.2026  Gutschrift  -1.519,04 EUR
+Neuer Kontostand: 11.593,81 EUR
+Dokument maschinell erstellt.

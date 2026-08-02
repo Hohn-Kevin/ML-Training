@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Mainland Bank
+Kontoinhaber/in: David Hohn
+IBAN: DE91545721054221290463 | Auszug 6/2026
+Alter Kontostand: 3.481,46 EUR
+30.07.2026  Überweisung Miete  +76,16 EUR
+03.07.2026  Dauerauftrag  -1.006,43 EUR
+Neuer Kontostand: -847,53 EUR
+Dokument maschinell erstellt.

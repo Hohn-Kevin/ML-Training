@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+HanseBank
+Kontoinhaber/in: Nico Schneider
+Auftraggeber-IBAN: DE77965401697581413135
+Empfänger: Rheinblick AG | IBAN DE00565597057126678108
+Betrag: 8.623,65 EUR
+Verwendungszweck: ZAHLUNG-2027-21476
+Ausführungstag: 21.06.2026 | Status: gebucht
+Dokument maschinell erstellt.

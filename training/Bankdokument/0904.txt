@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Mainland Bank
+Kontoinhaber/in: Felix Klein
+Auftraggeber-IBAN: DE01176422605851940002
+Empfänger: Elbwerk KG | IBAN DE41191020345199094810
+Betrag: 5.422,89 EUR
+Verwendungszweck: ZAHLUNG-2023-85241
+Ausführungstag: 27.07.2026 | Status: ausgeführt
+Dokument maschinell erstellt.

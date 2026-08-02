@@ -1,0 +1,9 @@
+SEPA-ÜBERWEISUNGSBESTÄTIGUNG
+Rheinische Direktbank
+Kontoinhaber/in: David Schneider
+Auftraggeber-IBAN: DE72548294373145226129
+Empfänger: Wellenform GmbH | IBAN DE38278986533276833151
+Betrag: 8.705,58 EUR
+Verwendungszweck: ZAHLUNG-2027-96314
+Ausführungstag: 19.06.2026 | Status: angenommen
+Dokument maschinell erstellt.

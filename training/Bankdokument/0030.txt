@@ -1,0 +1,9 @@
+KONTOAUSZUG
+Nordbank
+Kontoinhaber/in: Yusuf Meyer
+IBAN: DE82146604582944951428 | Auszug 5/2026
+Alter Kontostand: 8.371,78 EUR
+17.07.2026  SEPA-Lastschrift Energie  -1.636,52 EUR
+07.07.2026  Bargeldauszahlung  +328,54 EUR
+Neuer Kontostand: 13.148,05 EUR
+Dokument maschinell erstellt.
